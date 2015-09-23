@@ -2,9 +2,12 @@
 
 * x86-64 processor
 * 2GB of RAM/main memory
-* 4GB  of disk space available
+* 8GB of disk space available
 * The drivers for your PC's graphics drivers should be updated for compatibility with BlueStacks
 [http://support.bluestacks.com/hc/en-us/articles/201502356](http://support.bluestacks.com/hc/en-us/articles/201502356)
+* 1366x768 is minimum screen size to run this bot, and you will need to auto-hide the windows task bar to allow the BOT to work correctly.
+
+> The BOT requires the entire BlueStacks window to be visible during start up and learning building locations.  You also can not have any windows overlapping the BS window during operation.  Failure to follow this rule will create errors locating camp, or locating barrack.
 
 
 ***
@@ -49,3 +52,29 @@
 
 ***
 
+**INSTALLATION**
+
+* Run the autoit,  Install with double click , remember x86 install 
+![](https://i.imgur.com/TBpMXa6.png)
+
+* Run Visual C++ 2010 and the .NET Framework 4.5 , simple install, reboot the PC
+
+* Install BlueStacks : [GUIDE](https://mybot.run/forums/showthread.php?tid=448)
+
+* After installation of Bluestacks you must install 860x720.reg and restart your computer
+
+* Starts the Bluestacks and add your gmail account that is associated with the account clash of clans
+
+* Verify yours DPI Through Display Settings
+![](https://i.imgur.com/E23U2bT.jpg)
+
+* The game Clash of clans must be set in English
+![](https://i.imgur.com/gpD0hAG.jpg)
+
+* Modify your power options, the monitor can not be turned off or in hibernation mode.
+
+*
+
+* After downloading the BOT in a .rar file, decompresses. Inside the folder you will have .au3 file (beginning Bot file) opens with autoit and press the F5 key.
+
+* How to set up the BOT : https://www.youtube.com/watch?t=6&v=3V6kVbQt4xc
