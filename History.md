@@ -31,7 +31,7 @@ Others Developers: odySSeys / AtoZ / GkevinOD / kojometa / vanadium / Kaz / cryz
 
 **ClashGameBot**
 
-The Bytecode club Administration wants to change the license and the name (ClashBot) and uses original Opensource Code to a Paid bot ( closed source ), the original team left and continue the project under another name, was born GameBot.org
+The Bytecode club Administration wants to change the license and the name to ClashBot and used original Opensource Code to a Paid Bot and closed source. The original team left and continue the project under another name, was born GameBot.org
 * https://mybot.run/forums/thread-72.html  
 * https://mybot.run/forums/thread-99.html
 
