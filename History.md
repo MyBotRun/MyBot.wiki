@@ -3,7 +3,7 @@
 * A Free Clash of Clans bot.
 * A bot is a general term in gaming that is used to refer to a character controlled by a computer.
 
-**When did it start?**
+**When did it started?**
 
 * December 2014 with a couple of members from The ByteCode Club
 [https://the.bytecode.club/forumdisplay.php?fid=127](https://the.bytecode.club/forumdisplay.php?fid=127)
