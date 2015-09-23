@@ -28,3 +28,11 @@ Others Developers: odySSeys / AtoZ / GkevinOD / kojometa / vanadium / Kaz / cryz
 **First version:**
 * [http://ge.tt/6Twq4O72](http://ge.tt/6Twq4O72)
 * [http://pastebin.com/nPRfLWBg](http://pastebin.com/nPRfLWBg)
+
+**ClashGameBot**
+
+The Bytecode club Administration wants to change the license and uses original Opensource Code to a Paid bot ( closed source ), the original team left and continue the project under another name, Born GameBot.org
+https://mybot.run/forums/thread-72.html  https://mybot.run/forums/thread-99.html
+
+
+**
