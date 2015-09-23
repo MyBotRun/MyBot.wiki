@@ -1,0 +1,51 @@
+**HARDWARE Requirements**
+
+* x86-64 processor
+* 2GB of RAM/main memory
+* 4GB  of disk space available
+* The drivers for your PC's graphics drivers should be updated for compatibility with BlueStacks
+[http://support.bluestacks.com/hc/en-us/articles/201502356](http://support.bluestacks.com/hc/en-us/articles/201502356)
+
+
+***
+
+**SOFTWARE Requirements**
+
+* Must have at least Windows Vista/7/8/8.1 (CGB 4.X+ doesn't support Windows XP anymore if you're using one upgrade your Operating system)
+* BlueStacks App Player 0.9.24.5311 (Android emulator)
+* Microsoft Visual C++ 2010 Redistributable Package (x86)
+* Microsoft .NET Framework 4.5
+* Autoit
+* Dirext X 9.0 or higher installed on your system
+
+> the BlueStacks warns of installation on VM or VPS:
+> Do not recommend installing the BlueStacks App Player if you have a virtual machine, e.g., Microsoft Virtual PC, VMWare Workstation, or Oracle Virtualbox, installed on the same PC
+
+
+***
+
+**Before Installation**
+
+* MyBot only support ClashOfClans English Language.
+
+* Some important notes for all Users below Town Hall 7:
+> **This farming bot is designed for use on bases that are Town Hall level 6 and above.**
+> **Bot has been shown (and tested) to work with minor annoying bad habits on Town Hall level 4 and up.  Use on TH below between 4-6 will have image detection issues (among other problems), especially when upgrading barracks or camps.  These can not be fixed.**
+> **The bot requires at least 2 barracks to be operational and not being upgraded for the troop training code to work.**
+> **Only "barracks mode" troop training is recommended for all users below TH5 to avoid known issues.**
+> **The developers have taken great care to make sure the bot does not use gems during operation, but due to the small size of the storage's and relatively high costs of troops and upgrades below TH4, the bot may try use gems,or buy gems from the Play Store, or refuse to run due low resource levels.  This can not be fixed.**
+> **Use on TH below level 6 is not recommended or supported. We apologize for any inconvenience this creates.**
+
+* You must Change you Pc Sleep Settings to "Never Sleep" and Screen display always ON...
+> **The Bot use the image detection to work , if the Screen/GPU is off will not work.**
+> Control Panel / Power Options
+
+* DPI scaling must be 100% ...
+> **Image Detection need the correct Size/Resolution to work**
+
+* Aero must be Enabled for Working Background mode ... 
+> Read Here : [LINK](http://www.guidingtech.com/5195/aero-effects-back-from-basic-color-scheme-windows-7/)
+
+
+***
+
