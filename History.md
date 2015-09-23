@@ -38,7 +38,7 @@ The Bytecode club Administration wants to change the license and the name to Cla
 
 **MyBot**
 
-We lost the Domain and server access because one GameBot Administrator was hacked. The Developers Team change all the access and started a new name project 
+We lost the Domain and Server access. "One Administrator was hacked". The Developers Team change all the access and started a new name project.
 * https://mybot.run/forums/thread-8617.html
 * https://mybot.run/forums/thread-8753.html
 
