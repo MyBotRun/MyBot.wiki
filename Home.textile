@@ -1,7 +1,7 @@
 !http://i.imgur.com/kcR9pyH.png(Logo)!
 Welcome to the MyBot wiki!
 
-* History
+* "History":https://github.com/MyBotRun/MyBot/wiki/History
 * License
 * Introduction
 * Installation 
