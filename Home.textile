@@ -9,7 +9,7 @@ Welcome to the MyBot wiki!
 * Best coding practices
 * Documentation
 * Defined Functions
-* Social Media Contacts
+* "Social Media Contacs":https://github.com/MyBotRun/MyBot/wiki/Social-Media
 
 
 
