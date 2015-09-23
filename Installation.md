@@ -73,8 +73,13 @@
 
 * Modify your power options, the monitor can not be turned off or in hibernation mode.
 
-*
+* 
 
 * After downloading the BOT in a .rar file, decompresses. Inside the folder you will have .au3 file (beginning Bot file) opens with autoit and press the F5 key.
 
 * How to set up the BOT : https://www.youtube.com/watch?t=6&v=3V6kVbQt4xc
+
+
+***
+
+![](https://i.imgur.com/7uUnNgh.png)
