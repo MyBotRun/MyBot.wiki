@@ -2,9 +2,9 @@
 Welcome to the MyBot wiki!
 
 * "History":https://github.com/MyBotRun/MyBot/wiki/History
-* License
-* Introduction
-* Installation 
+* "License":https://github.com/MyBotRun/MyBot/wiki/Installation
+* "Introduction":https://github.com/MyBotRun/MyBot/wiki/Introduction
+* "Installation":https://github.com/MyBotRun/MyBot/wiki/Installation
 * FAQ
 * Best coding practices
 * Documentation
