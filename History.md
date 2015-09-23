@@ -6,7 +6,7 @@
 **When did it start?**
 
 * December 2014 with a couple of members from The ByteCode Club
-https:// the.bytecode.club / forumdisplay.php?fid=127
+[https://the.bytecode.club/forumdisplay.php?fid=127](https://the.bytecode.club/forumdisplay.php?fid=127)
 * From v1 to v5.5.1.1 the bot name was “COC Bot”
 * ClashGameBot from [old 5.6] v1 to v4.1.1
 * MyBotRun from 4.1.1 to .... 
@@ -14,7 +14,7 @@ https:// the.bytecode.club / forumdisplay.php?fid=127
 **Original Developers**
 
 * Started with a simple idea from Antidote
-https:// the.bytecode.club / showthread.php?tid=155
+[https://the.bytecode.club/showthread.php?tid=155](https://the.bytecode.club/showthread.php?tid=155)
 
 > I don’t intend to create a full feature bot since it’s very time consuming to fine tune all details for everyone’s use. For now it just helps me train troops and attack. I created this thread so people who are interested can discuss/share info
 – Antidote
