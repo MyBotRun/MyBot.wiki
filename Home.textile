@@ -1,0 +1,14 @@
+!http://i.imgur.com/kcR9pyH.png(Logo)!
+Welcome to the MyBot wiki!
+
+* History
+* License
+* Introduction
+* Installation 
+* FAQ
+* Best coding practices
+* Documentation
+* Defined Functions
+
+
+
