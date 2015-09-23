@@ -6,7 +6,7 @@ Welcome to the MyBot wiki!
 * "Introduction":https://github.com/MyBotRun/MyBot/wiki/Introduction
 * "Installation":https://github.com/MyBotRun/MyBot/wiki/Installation
 * FAQ
-* Best coding practices
+* "Best coding practices":https://github.com/MyBotRun/MyBot/wiki/Best-coding-practices
 * Documentation
 * Defined Functions
 * "Social Media Contacs":https://github.com/MyBotRun/MyBot/wiki/Social-Media
