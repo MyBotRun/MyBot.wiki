@@ -14,7 +14,7 @@
 **Original Developers**
 
 * Started with a simple idea from Antidote
-[https://the.bytecode.club/showthread.php?tid=155](https://the.bytecode.club/showthread.php?tid=155)
+[https://the.bytecode.club/showthread.php?tid=155](https://the.bytecode.club/showthread.php?tid=155&pid=773#pid773)
 
 > I don’t intend to create a full feature bot since it’s very time consuming to fine tune all details for everyone’s use. For now it just helps me train troops and attack. I created this thread so people who are interested can discuss/share info
 – Antidote
