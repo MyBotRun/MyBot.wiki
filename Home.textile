@@ -6,8 +6,8 @@ Welcome to the MyBot wiki!
 * "Introduction":https://github.com/MyBotRun/MyBot/wiki/Introduction
 * "Installation":https://github.com/MyBotRun/MyBot/wiki/Installation
 * FAQ
-* "Best coding practices":https://github.com/MyBotRun/MyBot/wiki/Best-coding-practices
-* "Code organization":https://github.com/MyBotRun/MyBot/wiki/Code-Organization
+* "Best Coding Practices":https://github.com/MyBotRun/MyBot/wiki/Best-coding-practices
+* "Code Organization":https://github.com/MyBotRun/MyBot/wiki/Code-Organization
 * "Defined Functions":https://github.com/MyBotRun/MyBot/wiki/Defined-Functions
 * "Social Media Contacs":https://github.com/MyBotRun/MyBot/wiki/Social-Media
 
