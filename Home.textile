@@ -9,6 +9,7 @@ Welcome to the MyBot wiki!
 * Best coding practices
 * Documentation
 * Defined Functions
+* Social Media Contacts
 
 
 
