@@ -1,3 +1,7 @@
+Clash Of Clans is propriety of SuperCell. Please read ToS : http://supercell.com/en/terms-of-service/
+
+***
+
 Important ToS from SuperCell:
 
 * You shall not create an Account or access the Service if you are under the age of 13
