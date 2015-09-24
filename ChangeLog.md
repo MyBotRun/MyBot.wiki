@@ -159,3 +159,32 @@
  * Fix - Bug STOP button did not respond correctly.
  * Fix - PushBullet - Send a blank screenshot when drop trophies
  * Fix - PushBullet - AlertPBLastRaidTxt now available
+
+* **V3.1.3**
+ * Fix - PushBullet - Error: "Variable not declared"
+
+* **V3.1.4**
+ * Fix - Bot stuck at check main screen
+
+* **V3.1.5**
+ * Fix - Train loop and not attack
+ * Fix - Stop button work immediately
+ * Add- Train now can wait to full if it detected camp nearly full --> save time
+It mean, when see camp nearly full: ex: 210/200 , it will not do other process(donate, collect,...), and only forcus on train for wait it full then attack
+ * Improved - memory management
+ * Improved - PushBullet, add "Delete All Messages"
+
+* **V3.1.6**
+ * Fix - Loop at the main screen.
+ * Fix - If you stop it while its in that loop state it tries to attack your own base.
+ * Fix - If you stop the bot while searching it starts spamming.
+ * Fix - HALT ATTACK OPTION BREAKS.
+
+* **V3.1.7**
+ * Fix - PushBullet - Message for Wall upgrades with Gold or Elixir separated
+ * Fix - PushBullet - Reduced number of calls/pushes to the PushBullet servers :-)
+Note: If you don't use PushBullet, you can use v3.1.6 also.
+
+* **V3.1.8**
+ * Fix - Hide BlueStacks screen not working for some
+
