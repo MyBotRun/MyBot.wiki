@@ -64,4 +64,98 @@
  * Stats page overhaul giving much more detail as to how your bot is performing
  * Many other minor bug fixes
 
-* **V2.1**
+* **V3**
+ * New image detection system in place
+ * Auto detect collectors
+ * Auto detect all barracks including dark barracks
+ * Attack now (see a base you want to target and with a click of a button the bot will initiate the attack sequence)
+ * Brand new donation system with the ability to whitelist/blacklist keywords
+ * Improved character recognition
+ * Much faster donation filling requests
+ * Train all troops
+ * Super fast village searching (default is 0 seconds)
+ * Fixed wallbreaker detection bug
+ * Much improved zooming out
+ * Faster troop training
+ * Smartest ever seen training system which will auto fill empty slots with archers ensuring your army camps are always full
+ * Smart automatic attack modes (select weak base and it will still look for dead bases, select dead bases and the bot will also look for weak bases)
+ * Auto detect your Town Hall (no more manually selecting it)
+ * Lightning attack on DE storage now implemented
+ * Added option to use Heroes to auto drop trophies
+ * Boost spell factory option added wit hthe ability to select how many spells should be created before being used
+ * Building coordinates now saved in a seperate config file so you can now share your bot settings with your friends
+ * Auto upgrade building option added
+ * Heroes automatically restore health by activating special abilities if not used in battle
+ * Advanced troop deployment options added (drop troops on the redline, near Gold collectors/Elixir collectors & DE pumps
+ * Brand new Weak Base feature which detects village Mortar and Wizard Towers
+ * Removed GUI skin for lighter feel and better performance
+ * Removed Bot preloader
+ * Changed GUI to include tabbed options as apposed to buttons for future features
+
+* **V3.0.1**
+ * Hot Fixs
+ * Fixed some stability issues
+ * Fixed DonateCC not recognising text
+ * More checks added to detect if Army Camp is full
+
+* **V3.0.2**
+ * Added automatic checks to ensure end user meets correct NET Framework version/VS ++
+
+* **V3.0.3**
+ * Fixed "cannot locate next button" issue
+ * Fixed bug that sometimes made BS disconnect due to false reading on inactivity
+ * Fixed rare case of the bot sometimes clicking on "boost" when not requested
+
+* **V3.0.4**
+ * Fixed train archer issue
+ * Fixed train loop issue
+ * Fixed train when boosted issue
+ * No more bot not zoomout
+ * Fastest detect "Device Connect" , dont worry, bot can see you connect by other device right away
+ * Auto connect after "Coc Error Stop.."
+ * Fastest detect OOS for comeback attack as soon as possible (previous 1 min, now only 3 ---> 10s)
+ * Shorten tab descriptions so no scroll needed
+ * Fix auto activate heroes by health , now it's possible to drop heroes in first wave
+ * Change village search to make compatible bully mode and trophy mode and weak base mode
+ * Fix remain troop with smart attack , no more troops not deploy
+ * Fix problem with smart attack and number side = 1
+
+* **V3.1**
+ * FIX - Train HOGS after May 11 Update from SuperCell
+ * FIX - Issues with chat request not read
+ * FIX-  Issue with chat - stuck in donation
+ * FIX - Unable to zoom out COC in bluestacks
+ * FIX - Queen ability auto engage
+ * FIX - Detection of some troops like dragons
+ * FIX - Miss click on "Surrender" / "End battle"
+ * FIX - Mod spend Gems to upgrade building
+ * FIX - ArmyCamp not available
+ * FIX - DropTrophy don't wait for 70% army when not using DeadBase attack
+ * FIX - GUI: VillageSearch Delay starts at 0 second by default
+ * Improve - Pushbullet
+ * Improve - the Wall detection and Upgrade
+ * Improve - the waiting for mainscreen
+ * Improve - the Building upgrade with the minimun to save like walls.
+ * Improve - Train Only 25 troops each time
+ * Improve - the Pause/Stop button
+ * Improve - RedArea zone detection
+ * Improve - Don't click on the ClanCastle when already full (no Gems window)
+ * Improve - DonateCC - dont click below the black area to prevent CoC close.
+ * Improve - DonateCC - detect when Donate screen is partly hidden
+ * Add - PushBullet remote and more stats
+ * Add - Unbreakable mode - farm defenses
+ * Add - Clan Castle option: Balance between the donation and castle use
+ * Add - AttackReport: loot info after attack on log and on GUI more accurate
+ * Add - GUI: Profile option to load/save config.ini
+ * Add - GUI: Take Loot Snapshot can include Loot Info in filename
+ * Updated: GUI tab PushBullet to Notify
+ * Updated: GUI Credits
+
+* **V3.1.1**
+ * Fix - Bug OOS each search
+ * Fix - PushBullet - AlertPBVillage and AlertPBLastAttack now available
+
+* **V3.1.2**
+ * Fix - Bug STOP button did not respond correctly.
+ * Fix - PushBullet - Send a blank screenshot when drop trophies
+ * Fix - PushBullet - AlertPBLastRaidTxt now available
