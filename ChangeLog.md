@@ -64,7 +64,7 @@
  * Stats page overhaul giving much more detail as to how your bot is performing
  * Many other minor bug fixes
 
-* **V3**
+* **V3.0**
  * New image detection system in place
  * Auto detect collectors
  * Auto detect all barracks including dark barracks
@@ -188,3 +188,156 @@ Note: If you don't use PushBullet, you can use v3.1.6 also.
 * **V3.1.8**
  * Fix - Hide BlueStacks screen not working for some
 
+* **V4.0**
+ * New attack log
+ * Make a photo of your village
+ * Use barracks mode with dark barrack troops custom army
+ * Dual search tab, livebase and deadbase
+ * Gold + Elixir condition added
+ * Dual options for livebase and deadbase
+ * Clan Castle balance D/R ratio
+ * Added preset list of troops to be used while attacking
+ * TH Bully can be (and must be) used with attack settings from deadbase or livebase
+ * Add option exit if resources lower than the set values
+ * Add option exit if no resourcea left
+ * Add option exit if one or two stars earned
+ * Enable sharing replay
+ * Donate custom troops
+ * Latin Alphabetic + Numbers + special characters ( like ñ , ç and ã ) , special Turkish and Russian characters. 
+ * Moved here halt attack options from log tab
+ * Multiple profiles
+ * Added option auto clear Tombstones
+ * Minimum resource values that should be met to restart attacking after halting attack because of low resources
+ * Add upgrade Buildings and Heroes
+ * Add save one Builder for walls
+ * Add upgrade Laboratory
+ * Add restart command
+ * Add stop command
+ * Add Army camp full notification
+ * Compliant to new Pushbullet API syntax
+ * Check latest version
+ * Auto delete log and temp files older than date
+ * Check Game language (English is needed for bot)
+ * Set delay for slow pc
+ * Automatic press start button on-load
+ * Automatic positioning of BlueStacks and Bot windows when start button pressed
+ * Write log coordinates
+ * Make screenshot in PNG format (jpg as default)
+ * Donate CC, Request CC and Drop CC scheduler
+ * Force total army camp if not auto detected (instead of asking)
+ * Two rows tabs GUI
+ * Minor bug fix
+ * Anti-gem spend fix : rearm, walls, build, spells, search,requestCC, ugrade heroes, train
+ * New OCR recognition improved - Latin Alphabetic + special letters + numbers / Russian / Turkish
+ * Debug code add 
+
+* **V4.0.1**
+ * CoC English language check improved, should work for everyone
+ * Unnecessary Weak Base checking fixed
+ * Fix for never getting a match with Weak Base option together with Dual Search mode
+ * Search reduction is now applied separately for Dual Search Mode (Dead / Live Base) (affects only if you use "Enabled after X skips")
+ * Bot now does not crash if you have more than 11 troops/spells/heroes/cc available while attacking
+ * Bot now does not crash while checking for remaining troop, if it deployed all your available units
+ * Heroes [Queen] automatic ability activation fixed
+ * Clan Castle troop request disabling is fixed
+ * Custom Troop Wizard training is fixed
+ * Dark Troop training is now balanced
+ * Auto Start feature now does not cause bot and PushBullet remote control to malfunction
+ * TH Snipe zoom out issue is fixed
+ * Fixed the log for dark elixir and trophy gain after the attack
+ * Fixed "End battle when no resources left"
+ * Save one builder for wall upgrading logic error fixed
+ * Unbreakable mode "excess cloud watching time"
+ * Zoom out endless loop fixed
+ * King Deployment fixed
+ * Fixed the problem with reading some troop quantities
+ * Improved bot version check
+ * Improved OCR
+ * Troop training is now done using the new army view button
+ * New army view is used to detect available number of barracks and dark barracks
+ * TH Snipe GBarch attack now comes with the official release
+ * Early Detection for Take-A-Break warning
+ * Added 2nd attempt to read Take-A-Break text for slow PC, VM and VPS after a short delay.
+ * Return of the "Not a Dead Base" "Not a Live Base" "Not a Weak Base for Dead/Live Base" info message while searching
+ * New Dark Spells are now recognized
+ * Manual locating (Town Hall, Barracks, Clan Castle, Laboratory, Spell Factory) is improved
+ * Prevention of bot going out of screen when moving
+ * When using automatic positioning of BlueStacks and Bot, bot will no longer accidentally go off the screen with BS
+ * Addition of ignoring level 6-7-8 Elixir Collectors for TH9-10s is removed
+
+* **V4.1**
+ * Reading Profile report bug on slow PC
+ * Town Hall Snipe troop Balancing
+ * Locate upgrade crash when BS window is not open
+ * Read error on Dark Elixir Storage
+ * Clan Castle recognition issue in Troop deployment bar, and failed deployment
+ * Drop trophy attack without enough troops bug
+ * Attack Report Reading values bug for slow PC
+ * Issues in RequestCC for slow PC
+ * Unbreakable not attacking when camp is full bug
+ * Zoom out bug when users base had valid colors in same place as pixel check
+ * Stuck in "Waiting for mainscreen" endless loop bug
+ * Reduced the setlog text color rainbow to use consistent colors for common messages
+ * Next button coordinates to avoid clicking config button when OOS error.
+ * "Check Obstacles not checking for battle end button" bug
+ * Village search not ending battle when out of gold bug
+ * BlueStacks and AutoIt crashes due DLL error
+ * Barracks boost not working due bad pixel color check
+ * Not attacking due Train troop loop when barracks full
+ * Building locating process
+ * Reduced building locating @ startup if already known
+ * GBARCH TH Snipe algorithm
+ * Increased speed of collecting
+ * Changed training to use barracks tabs instead of prev/next buttons to ensure proper barracks
+ * Changed Default trophy level to 5000 to prevent unwanted trophy loss
+ * Code readabililty through more use of screen coordinates
+ * Skip locating buildings for OOS
+ * Ability to specify profile when starting via command line
+ * Extra character spaces in GUI for longer village names
+ * Status update count down timer for Take-A-Break
+ * Reboot PC option to Halt modes
+ * Code to avoid Zoom out hang bug due window focus loss
+ * Removed/Improved debugsetlog messages to improve execution speed and maintain diagnosis capabilities.
+ * Code to allow Bot folder to work on any drive in PC.
+ * Startup message when Bot detects Town hall below TH6
+
+* **V4.1.1**
+ * Collecting Mines/pumps with Collect resources disabled
+ * Bot not clearing shield after Take-A-Break, and not attacking loop
+ * Barracks mode with an additional dark troops training issues
+ * Slow close of Profile Report window creating errors and not attacking loops 
+ * Bot doesn't pre-cook dark troops
+ * Training troops capacity problem, trouble reading number "2"
+ * Balloons in First slot position during attack returning the incorrect number
+ * TH Snipe not deploying Hero's or Clan Castle
+ * BS but not CoC opened when bot 1st started
+ * Boosting barracks confuses troop training
+ * Wallbreaker training issues
+ * Rare problem with reading "a" and "o" in building text OCR
+ * Unbreakable mode unnecessary farming due default values reversed
+ * Added Y offset to auto windows arrange to fix bad positions
+ * Donated troops not subtracted from camp properly, and train not adding troops properly
+ * Temporarily removed automatic version check due issues with GitHub repo
+ * Upgrade lab occasionally not reading values correctly for page 2 of lab upgrades
+ * Gem window not always closing if out of elixir during troop training
+ * modified open BS to stop a random recursive loop event
+ * village search not seeing OOS for 5 loops and going inactive and losing trophy
+ * Zoom out not working if user has black pixels in same place as window check
+ * Removed wall upgrade disable if code cannot find anymore walls to upgrade, keeps trying forever even if it’s hopeless
+ * Changed minimum troop requirements for unbreakable mode based on the attack dead base setting
+ * Troop training and balancing code adjusted for fewer out of balance events during TH Snipe
+ * Adjusted log messages for "out of Elixir" during training to show type of elixir
+ * Reset fast attack flag if Take-A-Break event happens to avoid rare looping issues due multiple errors.
+ * Increased Village search max wait times to compensate for slow PC with variable loop to not impact normal PC
+ * Changed barracks mode training to add max number of troops for lvl10 barracks
+ * Increased searching speed by removing unnecessary weak base searching, if other resource conditions are not met.
+ * Process to stop and Start BS/CoC for OOS or other errors
+ * Changed close BS code to include a stop of all processes and services.
+ * change order of profile report and village report to avoid replication of function calls.
+ * Error trap, and restart BS when BS is not running to avoid getBSPos crash
+ * Missing icons for Dark spells used in Lab Upgrade GUI
+ * Code to remove ghost icons created by restarting BS
+ * Button to misc tab to reset all building information by deleting building.ini
+
+* **V4.2**
+ * Incoming 
