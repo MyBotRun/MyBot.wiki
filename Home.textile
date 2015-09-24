@@ -10,6 +10,9 @@ Welcome to the MyBot wiki!
 * "Code Organization":https://github.com/MyBotRun/MyBot/wiki/Code-Organization
 * "Defined Functions":https://github.com/MyBotRun/MyBot/wiki/Defined-Functions
 * "Social Media Contacs":https://github.com/MyBotRun/MyBot/wiki/Social-Media
+* "ChangeLog":https://github.com/MyBotRun/MyBot/wiki/ChangeLog
+
+
 
 
 
