@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/WjiJGPF.png)
 
 ***
-
+* [Home](https://github.com/MyBotRun/MyBot/wiki)
 * [History](https://github.com/MyBotRun/MyBot/wiki/History)
 * [License](https://github.com/MyBotRun/MyBot/wiki/Installation)
 * [Introduction](https://github.com/MyBotRun/MyBot/wiki/Introduction)
