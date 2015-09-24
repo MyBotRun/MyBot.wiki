@@ -1,5 +1,6 @@
 ![](http://i.imgur.com/WjiJGPF.png)
 
+***
 
 * [History](https://github.com/MyBotRun/MyBot/wiki/History)
 * [License](https://github.com/MyBotRun/MyBot/wiki/Installation)
