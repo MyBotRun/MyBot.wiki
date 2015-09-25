@@ -45,6 +45,8 @@ We lost the Domain and Server access. "One Administrator was hacked". The Develo
 
 ***
 
+Old Versions : https://github.com/MyBotRun/CoCBot
+
 **SOME PICTURES**
 
 ![CB V1](http://i.imgur.com/43y7jXg.png)
