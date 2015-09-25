@@ -41,3 +41,21 @@ The Bytecode club Administration wanted to change the license and the name to Cl
 We lost the Domain and Server access. "One Administrator was hacked". The Developers Team change all the access and started a new name project.
 * https://mybot.run/forums/thread-8617.html
 * https://mybot.run/forums/thread-8753.html
+
+
+***
+
+**SOME PICTURES**
+
+![CB V1](http://i.imgur.com/43y7jXg.png)
+
+![CB V2](http://i.imgur.com/lbOHN0S.png)
+
+![CB V3](http://i.imgur.com/nzwCvWR.png)
+
+![CB V4](http://i.imgur.com/F9SEwYz.png)
+
+![CGB V1](http://i.imgur.com/tDmC6b4.png)
+
+![CGB V3](http://i.imgur.com/mCB9sd7.png)
+
