@@ -57,5 +57,9 @@ We lost the Domain and Server access. "One Administrator was hacked". The Develo
 
 ![CGB V1](http://i.imgur.com/tDmC6b4.png)
 
+![CGB V2](http://i.imgur.com/E6ShOzy.png)
+
 ![CGB V3](http://i.imgur.com/mCB9sd7.png)
+
+![CGB V4](http://i.imgur.com/tL3oL2b.png)
 
