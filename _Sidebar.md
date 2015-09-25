@@ -1,4 +1,4 @@
-![](http://i.imgur.com/WjiJGPF.png)
+![](http://i.imgur.com/tvw6NyK.png)
 
 ***
 * [Home](https://github.com/MyBotRun/MyBot/wiki)
