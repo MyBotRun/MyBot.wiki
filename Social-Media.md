@@ -6,4 +6,5 @@
 * [Forum](https://mybot.run/forums/)
 
 Any Problem please contact us : 
-https://mybot.run/forums/contact.php
+* https://mybot.run/forums/contact.php
+* mybot.run@gmail.com
