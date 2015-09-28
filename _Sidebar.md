@@ -23,5 +23,5 @@
  * End of the Battle
  * Report Profits
  * Stats
-* [Social Media Contacs](https://github.com/MyBotRun/MyBot/wiki/Social-Media)
+* [Social Media Contacts](https://github.com/MyBotRun/MyBot/wiki/Social-Media)
 * [ChangeLog](https://github.com/MyBotRun/MyBot/wiki/ChangeLog)
