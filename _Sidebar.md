@@ -10,18 +10,17 @@
 * [Best Coding Practices](https://github.com/MyBotRun/MyBot/wiki/Best-coding-practices)
 * [Code Organization](https://github.com/MyBotRun/MyBot/wiki/Code-Organization)
 * [Defined Functions](https://github.com/MyBotRun/MyBot/wiki/Defined-Functions)
- * Gui
- * Main loop
- * Locate Buildings
- * Train 
- * Boost
- * Donate/Request troops
+ * The GUI
+ * Attack Log
+ * Attack Coordinates
+ * Troop Composition
  * Search Conditions
- * Attack 
- * TH Bully
- * Th Snipes
+ * Donate/Request Troops
+ * Building Upgrades
+ * Miscellaneous Settings
+ * PushBullet Notifications
  * End of the Battle
- * Report Profits
- * Stats
+ * Expert Options
+ * Statistics Report
 * [Social Media Contacts](https://github.com/MyBotRun/MyBot/wiki/Social-Media)
 * [ChangeLog](https://github.com/MyBotRun/MyBot/wiki/ChangeLog)
