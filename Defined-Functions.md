@@ -1,15 +1,14 @@
 **Defined Functions**
 
-* Gui
-* Main loop
-* Locate Buildings
-* Train 
-* Boost
-* Donate/Request troops
-* Search Conditions
-* Attack 
-* TH Bully
-* Th Snipes
-* End of the Battle
-* Report Profits
-* Stats
+ * The GUI
+ * Attack Log
+ * Attack Coordinates
+ * Troop Composition
+ * Search Conditions
+ * Donate/Request Troops
+ * Building Upgrades
+ * Miscellaneous Settings
+ * PushBullet Notifications
+ * End of the Battle
+ * Expert Options
+ * Statistics Report
