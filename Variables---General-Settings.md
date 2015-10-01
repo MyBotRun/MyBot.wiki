@@ -1,4 +1,5 @@
 * **General Settings**
+
 * Global **CommandStop** = -1 :
  * $CommandStop = -1  ; initial
  * $CommandStop =  0  ; Halt Attack 
