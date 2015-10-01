@@ -2,7 +2,7 @@
 > `Each variable has a name (again, similar to a mailbox) and must start with the $ character and may only contain letters, numbers and the underscore _ character.
 
 * [General Settings](https://github.com/MyBotRun/MyBot/wiki/Variables---General-Settings)
-* debugging
+* Debugging
 * Search Settings
 * Troop types
 * Attack Settings
