@@ -22,5 +22,6 @@
  * End of the Battle
  * Expert Options
  * Statistics Report
+ * [Variables](https://github.com/MyBotRun/MyBot/wiki/Variables)
 * [Social Media Contacts](https://github.com/MyBotRun/MyBot/wiki/Social-Media)
 * [ChangeLog](https://github.com/MyBotRun/MyBot/wiki/ChangeLog)
