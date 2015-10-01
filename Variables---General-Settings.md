@@ -4,9 +4,11 @@
  * $CommandStop = -1  ; initial
  * $CommandStop =  0  ; Halt Attack 
  * $CommandStop =  3  ; Halt attack and Train Enabled ($bTrainEnabled)  and ArmyCamp full ($fullArmy) , will stop the train loop
+
 * Global **$ichkBotStop** = 0
  * $ichkBotStop = 0 ; The bot will run indefinitely
  * $ichkBotStop = 1 ; The bot will Stop if one of the Conditionals ($icmbBotCond) meets
+
 * Global **$icmbBotCond** 
  * $icmbBotCond = 0 ; Case 0 
  * $icmbBotCond = 1 ; Case 1 
