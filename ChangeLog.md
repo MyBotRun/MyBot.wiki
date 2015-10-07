@@ -360,8 +360,8 @@ Note: If you don't use PushBullet, you can use v3.1.6 also.
  * Removed some old code
  * Removed the Locate ArmyCamp , Barracks and Clan Castle from the First Run function
  * Wall upgrade execution speed improvement (removed direct calls to GUI)
- * Wall level 10 with moree 2 pictures
- * Train system balence troops in TH snipes
+ * Wall level 10 with extra 2 pictures
+ * Train system balance troops in TH snipes
  * Turn On the check version url updated
  * The Config file saved in Unicode to use the Cyrillic Alphabet
  * OCR name of Buildings
