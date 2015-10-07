@@ -373,4 +373,5 @@ Note: If you don't use PushBullet, you can use v3.1.6 also.
  * Zoom out issue when tall trees are located at top corner of base
  * Smart Attack 4 sides , some times was reported 3 sides deploy intead of 4
  * Pushbullet crash or errors when there are internet connection issues
+ * Fixed the train 20 archer when boosted error
  * Others minor issues fixed
