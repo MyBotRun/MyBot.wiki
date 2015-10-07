@@ -340,4 +340,40 @@ Note: If you don't use PushBullet, you can use v3.1.6 also.
  * Button to misc tab to reset all building information by deleting building.ini
 
 * **V4.2**
- * Incoming 
+ * New Icon and Banner : MyBot
+ * Enhanced Statistics with cool icons and loads of data
+ * User Selectable Random Delay for Village Searching Anti-Bot avoidance
+ * User DPI setting confirmation and warning if not correct
+ * Added set/reset buttons for quick editng AM/PM rows in donatecc/requestcc Time on expert tab
+ * Expanded Take-A-Break detection to include idle times
+ * Single barracks boost capability
+ * Add Scheduler to Boost Barracks
+ * Spell creation capability
+ * Read the Clan level and limits donate troops (5/6/8)
+ * Use Spells in TH Snipes
+ * Use Heroes in TH snipes
+ * Possibility of custom deploy in TH snipes
+ * Add the Cyrillic Alphabet to Donate troops
+ * Boost Heroes
+ * Boost Dark Spell Factory
+ * Add Options to TH Snipes
+ * Removed some old code
+ * Removed the Locate ArmyCamp , Barracks and Clan Castle from the First Run function
+
+ * Improvements: 
+ * Wall upgrade execution speed improvement (removed direct calls to GUI)
+ * Wall level 10 with moree 2 pictures
+ * Train system balence troops in TH snipes
+ * Turn On : check version url updated
+ * The Config file saved in Unicode to use the Cyrillic Alphabet
+ * OCR : The name of Buildings
+
+ * Bug Fixes: 
+ * Added missing CheckPower flags to drop trophy to enable hero activation before exiting like normal in return home process
+ * Added variable wait delay on Army camp size OCR that was impacted by extended donation message text.
+ * Total camp size not correct when switching profiles
+ * Prevent random troop drop due blind button clicks by return home function
+ * Zoom out issue when tall trees are located at top corner of base
+ * Smart Attack 4 sides , some times was reported 3 sides deploy intead of 4
+ * Pushbullet crash or errors when there are internet connection issues
+ * Others minor fixes issues
