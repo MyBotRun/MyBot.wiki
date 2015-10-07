@@ -340,6 +340,7 @@ Note: If you don't use PushBullet, you can use v3.1.6 also.
  * Button to misc tab to reset all building information by deleting building.ini
 
 * **V4.2**
+ * Will be release soon 
  * New Icon and Banner - MyBot
  * Enhanced Statistics with cool icons and loads of data
  * User Selectable Random Delay for Village Searching Anti-Bot avoidance
