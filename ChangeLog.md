@@ -1,3 +1,10 @@
+* **V4.2.1** Incoming 
+ * Fix the Donate All function
+ * Fix the Locate Barracks when one barrack is Upgrading
+ * Fix the Spells creation , reset the variables and Stop/Start Bot
+ * Minor GUI glitch, redline near Mine checkbox contained a text, now it is blank
+ * Fix some spelling setlogs
+ * Force random to put integer values in Attack algorithm 
 
 * **V4.2**
  * New Icon and Banner - MyBot
