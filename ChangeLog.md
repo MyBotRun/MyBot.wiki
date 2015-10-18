@@ -5,6 +5,8 @@
  * Minor GUI glitch, redline near Mine checkbox contained a text, now it is blank
  * Fix some spelling setlogs
  * Force random to put integer values in Attack algorithm 
+ * Fix the Armycamp size error because the Chat is Open
+ * Improve the Train System , now goes from Left to Right ArmyOverView window to Dark Spell Factory.
 
 * **V4.2**
  * New Icon and Banner - MyBot
