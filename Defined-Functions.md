@@ -5,6 +5,7 @@
  * Attack Coordinates
  * Troop Composition
  * Search Conditions
+ * Dead Bases detection
  * Donate/Request Troops
  * Building Upgrades
  * Miscellaneous Settings
