@@ -15,7 +15,7 @@
  * Attack Coordinates
  * Troop Composition
  * Search Conditions
- * Dead bases detection
+ * [Dead bases detection](https://github.com/MyBotRun/MyBot/wiki/Dead-Bases-detection)
  * Donate/Request Troops
  * Building Upgrades
  * Miscellaneous Settings
