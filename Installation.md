@@ -75,7 +75,7 @@
 
 * After downloading the BOT in a .rar file, decompresses. Inside the folder you will have .au3 file (beginning Bot file) opens with autoit and press the F5 key.
 
-* How to set up the BOT : https://www.youtube.com/watch?t=6&v=3V6kVbQt4xc
+* How to set up the BOT : https://youtu.be/j1Uyex9lzCU
 
 
 ***
