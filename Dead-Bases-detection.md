@@ -9,7 +9,7 @@ Image Search  for a Dead (Inactive ) Village is made with several images , previ
 
  * The meaning of E12F7  - "E"elixir Level "12" 1/3 "F"ill "7" 
 
-You can see to level 6/7/8/9 @AtoZ made only with 100% Filled, 10/11/12 have´s 3x % Filled.
+You can see to level 6/7/8/9 @AtoZ made only with 100% Filled, 10/11/12 haves 3x % Filled **( 1/3 , 2/3 and 3/3 )**
 
 ***
 
