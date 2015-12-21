@@ -8,12 +8,9 @@
  * New System to personalize your TH Snipes attack : \THsnipe\ csv files
  * New Walls Detection code - just need the new images
  * New TH detection - just need the new images with snow - new system to add more images - user friendly 
- * New Dead Base Detection - new system to add more images - user friendly
  * New Inactive Base detection - new system to add more images - user friendly 
  * Train system with scroll left for queued troops
  * A Lot of fixes to SC December Update and the Winter Theme!!
- * 
- * 
  * 
  * 
 
