@@ -1,3 +1,49 @@
+* **V5.0.3**
+ * Fix wait time to work properly in TH Attack CSV code
+ * Fix King Upgrade and building upgrade features to use new upgrade button location
+ * Added Dragon, Pekka, Hogs, Valkyrie, Witch images to enable donate capability
+ * Fix resource collection opening base edit window
+ * Fix Donate feature missing donation button at bottom of screen
+ * Fix Clan level check when not in clan
+ * Fix Clan level check if chat set to Global instead of Clan
+ * Fix endless loop when dropping trophy after OOS restart
+ * Fix on Trophy Drop when Attack Dead Base is enabled and Full Army <70% the bot would never drop trophy.
+ * Added check and log message if user has renamed program
+ * Enable Unbreakable mode after modification to use new PB information window (requires latest CoC APK)
+ * Added Grand Warden to available heroes for trophy drop
+ * Fixed Grand Warden Upgrade cost check and log message
+ * Added Chinese (@benchu1219), French (@Boju), and Russian GUI translations (@user provided)
+ * Fix Train Page loop error when user steals window focus and train page is not opened
+ * Updated display check message now that MBR will properly resize BS for displays below 1400x900
+ * Updated some previously missed location data in troop deployment for new 44x44 map and new BS size
+ * Improve reliabilty of OCR reading "1" in donation page
+ * Fix bot not attacking if shielded.
+ * Fix if surrender is not clicked due to not on Attack page, do not check for Okay button.
+ * Fix buildup of debug files due to debugOCR enabled on Donate function.
+ * Fix on TH Snipe CSV function gave an error when troop or delay values were identical.
+  
+* **V5.0.2**
+ * Fixed subscript error due to Multi Language support
+
+* **V5.0.1**
+ * Improved support for BlueStacks 2 and Droid4X
+ * Added Auto detection of System Local to auto set the BOT GUI language on first run, manual change will be remembered.
+ * Fix BoostBarrack and BoostHeroes misclicks
+ * Fix Locate Barracks misclicks
+ * Improved Donate, added some time between clicks to wait for proper windows to open/close
+ * Improved Early Take-a-break detection
+ * Added Snow Theme detection (and Normal Theme too) for deadbase and Townhall image selection used on Search
+ * Added Building images with snow (Elixir collectors, Townhall)
+ * Added GUI option to search for 75%+ full collectors on deadbase (default is 90%+)
+ * Improved checking for Request CC troops when the bot is just used for Donating troops, not checking all the time
+ * Fix Unnecessary checks for TH location on Drop Trophy
+ * Fix No longer Trophy loss counted when no lvl1/2 tier troop was available to deploy on Drop Trophy
+ * Fix Return Home button detection and misclicks on Attack button
+ * Improved Drop Spell on DE/TH side Attack
+ * Fix Recover from OOS do not start Search/Attack again immediately unless you have a full army
+ * Fix Searching for TH when TH Snipe is enabled
+ * Fix Detection of League level after Attack
+
 * **V5** 
  * GUI Multi Language
  * Bluestacks v2 and Droid4x supported
