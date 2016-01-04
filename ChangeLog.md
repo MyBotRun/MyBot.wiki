@@ -1,37 +1,4 @@
-* **V5.0.3**
- * Fix wait time to work properly in TH Attack CSV code
- * Fix King Upgrade and building upgrade features to use new upgrade button location
- * Added Dragon, Pekka, Hogs, Valkyrie, Witch images to enable donate capability
- * Fix resource collection opening base edit window
- * Fix Donate feature missing donation button at bottom of screen
- * Fix Clan level check when not in clan
- * Fix Clan level check if chat set to Global instead of Clan
- * Fix endless loop when dropping trophy after OoS restart
- * Fix on Trophy Drop when Attack Dead Base is enabled and Full Army <70% the bot would never drop trophy.
- * Fix immediate attack after drop trophy dead base attack due OoS condition
- * Added check and log message if user has renamed program
- * Enable Unbreakable mode after modification to use new PB information window (requires latest CoC APK)
- * Added Grand Warden to available heroes for trophy drop
- * Fixed Grand Warden Upgrade cost check and log message
- * Added Chinese (@benchu1219), French (@Boju), and Russian GUI translations (@user provided)
- * Fix Train Page loop error when user steals window focus and train page is not opened
- * Updated display check message now that MBR will properly resize BS for displays below 1400x900
- * Updated some previously missed location data in troop deployment for new 44x44 map and new BS size
- * Improve reliabilty of OCR reading "1" in donation page
- * Fix bot not attacking if shielded.
- * Fix if surrender is not clicked due to not on Attack page, do not check for Okay button.
- * Fix buildup of debug files due to debugOCR enabled on Donate function.
- * Fix on TH Snipe CSV function gave an error when troop or delay values were identical.
- * Fix zoom-out for BlueStacks 2 that sometimes ignores arrow-down-key by falling back to Ctrl-MouseWheelDown
- * Fix ADB return and home send key when Adb connection lost or Adb wasn't connected
- * Improved support for BlueStacks 2 and Droid4X
- * Fix Open ClashOfClans not to force restart of app
- * Add ability to choose which collectors to include in dead base checking
- * Fix BS1 CoC restart when checking for CoC main screen
- * Fix Bot Restarting after 2 OoS
- * Update Spells Detection on ArmyOverView
- * Fix Random Android Restart after Pressing Start Button
-  
+
 * **V5.0.2**
  * Fixed subscript error due to Multi Language support
 
