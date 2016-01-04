@@ -6,9 +6,9 @@
  * Fix Donate feature missing donation button at bottom of screen
  * Fix Clan level check when not in clan
  * Fix Clan level check if chat set to Global instead of Clan
- * Fix endless loop when dropping trophy after OOS restart
+ * Fix endless loop when dropping trophy after OoS restart
  * Fix on Trophy Drop when Attack Dead Base is enabled and Full Army <70% the bot would never drop trophy.
- * Fix immediate attack after drop trophy dead base attack due OOS condition
+ * Fix immediate attack after drop trophy dead base attack due OoS condition
  * Added check and log message if user has renamed program
  * Enable Unbreakable mode after modification to use new PB information window (requires latest CoC APK)
  * Added Grand Warden to available heroes for trophy drop
