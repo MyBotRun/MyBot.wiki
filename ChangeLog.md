@@ -8,6 +8,7 @@
  * Fix Clan level check if chat set to Global instead of Clan
  * Fix endless loop when dropping trophy after OOS restart
  * Fix on Trophy Drop when Attack Dead Base is enabled and Full Army <70% the bot would never drop trophy.
+ * Fix immediate attack after drop trophy dead base attack due OOS condition
  * Added check and log message if user has renamed program
  * Enable Unbreakable mode after modification to use new PB information window (requires latest CoC APK)
  * Added Grand Warden to available heroes for trophy drop
@@ -21,6 +22,15 @@
  * Fix if surrender is not clicked due to not on Attack page, do not check for Okay button.
  * Fix buildup of debug files due to debugOCR enabled on Donate function.
  * Fix on TH Snipe CSV function gave an error when troop or delay values were identical.
+ * Fix zoom-out for BlueStacks 2 that sometimes ignores arrow-down-key by falling back to Ctrl-MouseWheelDown
+ * Fix ADB return and home send key when Adb connection lost or Adb wasn't connected
+ * Improved support for BlueStacks 2 and Droid4X
+ * Fix Open ClashOfClans not to force restart of app
+ * Add ability to choose which collectors to include in dead base checking
+ * Fix BS1 CoC restart when checking for CoC main screen
+ * Fix Bot Restarting after 2 OoS
+ * Update Spells Detection on ArmyOverView
+ * Fix Random Android Restart after Pressing Start Button
   
 * **V5.0.2**
  * Fixed subscript error due to Multi Language support
