@@ -1,3 +1,11 @@
+* **V5.1.3**
+ * Fix GUI for Villages with 10.000.000 Gold or Elixir not properly displayed
+ * Updated French and Portuguese language files for GUI
+ * Improved background checks for new bot version
+ * Fix TH Snipe gold/elixir check type not being saved
+ * Fix the Shield color check in Attack page for the last SC update
+ * Fix the BlueStack1 size for the last SC update
+
 ﻿* **V5.1.2**
  * Fix pushbullet bot restart
  * Fix Droid4X launching CoC too early
