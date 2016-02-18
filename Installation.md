@@ -71,7 +71,7 @@
 
 * Modify your power options, the monitor can not be turned off or in hibernation mode.
 
-* After downloading the BOT in a .rar file, decompresses. Inside the folder you will have .au3 file (beginning Bot file) opens with autoit and press the F5 key.
+* After downloading the BOT in a .rar file, decompresses. Verifies if your Antivirus don't deleted any file. Inside the folder you will have .au3 file (beginning Bot file) opens with autoit and press the F5 key.
 
 * How to set up the BOT : https://youtu.be/j1Uyex9lzCU
 
