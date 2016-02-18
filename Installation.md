@@ -1,9 +1,9 @@
 **HARDWARE Requirements**
 
-* x86-64 processor
-* 2GB of RAM/main memory
-* 8GB of disk space available
-* The drivers for your PC's graphics drivers should be updated for compatibility with BlueStacks
+* x86-64 processor with Virtualization AMD-v/AMD-Vi or Intel VT-x/Intel VT-d
+* 4GB of RAM/main memory
+* 12GB of disk space available
+* The drivers for your PC's graphics drivers should be updated for compatibility with OpenGL ES 2.0
 [http://support.bluestacks.com/hc/en-us/articles/201502356](http://support.bluestacks.com/hc/en-us/articles/201502356)
 * 1366x768 is minimum screen size to run this bot, and you will need to auto-hide the windows task bar to allow the BOT to work correctly.
 
