@@ -59,9 +59,7 @@
 
 * Run Visual C++ 2010 and the .NET Framework 4.5 , simple install, reboot the PC
 
-* Install BlueStacks : [GUIDE](https://mybot.run/forums/showthread.php?tid=448)
-
-* After installation of Bluestacks you must install 860x720.reg and restart your computer
+* Install BlueStacks and root : [GUIDE](https://mybot.run/forums/index.php?/topic/15318-guide-how-to-auto-root-any-bluestacks-08103096-to-2085638/)
 
 * Starts the Bluestacks and add your gmail account that is associated with the account clash of clans
 
