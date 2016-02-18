@@ -3,7 +3,7 @@
 ***
 * [Home](https://github.com/MyBotRun/MyBot/wiki)
 * [History](https://github.com/MyBotRun/MyBot/wiki/History)
-* [License](https://github.com/MyBotRun/MyBot/wiki/Installation)
+* [License](https://github.com/MyBotRun/MyBot/wiki/License)
 * [Introduction](https://github.com/MyBotRun/MyBot/wiki/Introduction)
 * [Installation](https://github.com/MyBotRun/MyBot/wiki/Installation)
 * FAQ
