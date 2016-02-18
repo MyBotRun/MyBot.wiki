@@ -14,8 +14,8 @@
 
 **SOFTWARE Requirements**
 
-* Must have at least Windows Vista/7/8/8.1 (CGB 4.X+ doesn't support Windows XP anymore if you're using one upgrade your Operating system)
-* BlueStacks App Player 0.9.24.5311 (Android emulator)
+* Must have at least Windows Vista/7/8/8.1/10 (MBR 5.X+ doesn't support Windows XP anymore if you're using one upgrade your Operating system)
+* Emulator Client : BlueStacks App Player 0.9.XX (Android emulator) OU BlueStacks App Player 0.10.XX OU BlueStacks 2.x.x  OU MEmu 2.3.1 OU Droid4X 0.9.0.1 beta 
 * Microsoft Visual C++ 2010 Redistributable Package (x86)
 * Microsoft .NET Framework 4.5
 * Autoit
