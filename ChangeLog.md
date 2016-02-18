@@ -168,8 +168,6 @@
  * New Inactive Base detection - new system to add more images - user friendly 
  * Train system with scroll left for queued troops
  * A Lot of fixes to SC December Update and the Winter Theme!!
- * 
- * 
 
 * **V4.2.3** 
  * Improve Smart Attack 4 sides, some times was reported 3 sides deploy instead of 4, prevent some troops to drop on red line
