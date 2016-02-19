@@ -9,6 +9,7 @@
  * Add Halt - When Dark Elixir full and All Storage full modes
  * Add Remove all Obstacles from your village
  * Add MEmu and Droid4X *** True *** Background Mode (close laptop lid, Windows Lock Session/Switch User all supported now)
+ * Add new profile system. Allows profile names and the addition and deletion of profiles in the GUI.
  * Skip Donating Spells if you are not at least a TH8 or your Factory is Upgrading
  * Improve the ReArm and Reload Function
  * Improve Error Msg MBRFunc Close
