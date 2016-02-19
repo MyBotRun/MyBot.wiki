@@ -1,4 +1,4 @@
-* **V5.2** (Do not use old config files!)
+* **V5.2** (will be released soon)
  * Add Ability to train all spells
  * Add Milk Farm Attack
  * Add Collect Loot Cart
