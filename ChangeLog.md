@@ -1,4 +1,4 @@
-* **V5.2** (will be released soon)
+* **V5.2**
  * Add Ability to train all spells
  * Add Milk Farm Attack
  * Add Collect Loot Cart
