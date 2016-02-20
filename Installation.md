@@ -7,21 +7,21 @@
 [http://support.bluestacks.com/hc/en-us/articles/201502356](http://support.bluestacks.com/hc/en-us/articles/201502356)
 * 1366x768 is minimum screen size to run this bot, and you will need to auto-hide the windows task bar to allow the BOT to work correctly.
 
-> The BOT requires the entire BlueStacks window to be visible during start up and learning building locations.  You also can not have any windows overlapping the BS window during operation.  Failure to follow this rule will create errors locating camp, or locating barrack.
+> The BOT requires the entire BlueStacks window to be visible during start up and learning building locations.  You also can not have any windows overlapping the BS window during operation.  Failure to follow this rule will create errors while locating buildings.
 
 
 ***
 
 **SOFTWARE Requirements**
 
-* Must have at least Windows Vista/7/8/8.1/10 (MBR 5.X+ doesn't support Windows XP anymore if you're using one upgrade your Operating system)
-* Android emulator: BlueStacks App Player 0.9.XX OR BlueStacks App Player 0.10.XX OR BlueStacks 2.x.x  OR MEmu 2.3.1 OR Droid4X 0.9.0.1 beta 
-* Microsoft Visual C++ 2010 Redistributable Package (x86)
-* Microsoft .NET Framework 4.5
-* Autoit
+* Must have at least Windows Vista/7/8/8.1/10 (MBR 5.X+ doesn't support Windows XP anymore. If you're using Windows XP upgrade your Operating system)
+* Android emulator: [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.x.x](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/)  OR [MEmu 2.3.1](http://www.memuplay.com/) OR [Droid4X 0.9.0.1 beta ](http://www.droid4x.com/)
+* [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
+* [Microsoft .NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
+* [AutoIt](https://www.autoitscript.com/cgi-bin/getfile.pl?autoit3/autoit-v3-setup.exe)
 * Dirext X 9.0 or higher installed on your system
 
-> the BlueStacks warns of installation on VM or VPS:
+> BlueStacks warns about installation on VM or VPS:
 > Do not recommend installing the BlueStacks App Player if you have a virtual machine, e.g., Microsoft Virtual PC, VMWare Workstation, or Oracle Virtualbox, installed on the same PC
 
 
@@ -29,7 +29,7 @@
 
 **Before Installation**
 
-* MyBot only support ClashOfClans English Language.
+* MyBot only support Clash Of Clans English Language.
 
 * Some important notes for all Users below Town Hall 7:
 > **This farming bot is designed for use on bases that are Town Hall level 6 and above.**
@@ -45,6 +45,7 @@
 
 * DPI scaling must be 100% ...
 > **Image Detection need the correct Size/Resolution to work**
+> [Instructions](https://mybot.run/forums/index.php?/topic/15137-guide-change-dpi-to-100/)
 
 * Aero must be Enabled for Working Background mode ... 
 > Read Here : [LINK](http://www.guidingtech.com/5195/aero-effects-back-from-basic-color-scheme-windows-7/)
@@ -54,14 +55,14 @@
 
 **INSTALLATION**
 
-* Run the autoit,  Install with double click , remember x86 install 
+* Run AutoIt, Install with double click, remember to install as x86 
 ![](https://i.imgur.com/TBpMXa6.png)
 
-* Run Visual C++ 2010 and the .NET Framework 4.5 , simple install, reboot the PC
+* Run Visual C++ 2010 and the .NET Framework 4.5 installers, simple install, reboot the PC.
 
-* Install BlueStacks and root : [GUIDE](https://mybot.run/forums/index.php?/topic/15318-guide-how-to-auto-root-any-bluestacks-08103096-to-2085638/)
+* Install BlueStacks (find in software requirements section of this page)
 
-* Starts the Bluestacks and add your gmail account that is associated with the account clash of clans
+* Start BlueStacks and add your Google account that is associated with your Clash of Clans account
 
 * Verify yours DPI Through Display Settings
 ![](https://i.imgur.com/E23U2bT.jpg)
@@ -71,7 +72,7 @@
 
 * Modify your power options, the monitor can not be turned off or in hibernation mode.
 
-* After downloading the BOT in a .rar file, decompresses. Verifies if your Antivirus don't deleted any file. Inside the folder you will have .au3 file (beginning Bot file) opens with autoit and press the F5 key.
+* After downloading the BOT in a .zip file, extract it. Verify that your Antivirus hasn't deleted any files. Inside the folder you will have a file named MyBot.run.exe. Double click it.
 
 * How to set up the BOT : https://youtu.be/j1Uyex9lzCU
 
