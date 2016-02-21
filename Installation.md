@@ -39,12 +39,12 @@
 > **The developers have taken great care to make sure the bot does not use gems during operation, but due to the small size of the storage's and relatively high costs of troops and upgrades below TH4, the bot may try use gems,or buy gems from the Play Store, or refuse to run due low resource levels.  This can not be fixed.**
 > **Use on TH below level 6 is not recommended or supported. We apologize for any inconvenience this creates.**
 
-* You must Change you Pc Sleep Settings to "Never Sleep" and Screen display always ON...
-> **The Bot use the image detection to work , if the Screen/GPU is off will not work.**
+* You must Change your Pc Sleep Settings to "Never Sleep" and Screen display always ON...
+> **The Bot uses image detection to work , if the Screen/GPU is off it will not work.**
 > Control Panel / Power Options
 
 * DPI scaling must be 100% ...
-> **Image Detection need the correct Size/Resolution to work**
+> **Image Detection needs the correct Size/Resolution to work**
 > [Instructions](https://mybot.run/forums/index.php?/topic/15137-guide-change-dpi-to-100/)
 
 * Aero must be Enabled for Working Background mode ... 
@@ -57,6 +57,8 @@
 
 * Run AutoIt, Install with double click, remember to install as x86 
 ![](https://i.imgur.com/TBpMXa6.png)
+
+* Open Control Panel and uninstall **all** Visual C++ and .NET Framework. Reboot PC.
 
 * Run Visual C++ 2010 and the .NET Framework 4.5 installers, simple install, reboot the PC.
 
