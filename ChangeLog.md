@@ -1,4 +1,37 @@
-* **V5.2**
+* **V5.2.2**
+ * Fix "wait when other device" connects for MEmu/Droid4X and BS1/2 in non background mode
+ * Fix Barracks Boost issue when not all barracks boosted with missing image
+ * Fix Halt Mode stop immediately when time option used
+ * Fix Halt Mode not resume normal operation when stop condition is no longer valid
+ * Fix dead base stats .ini file being overwritten every time Bot is launched
+ * Fix problem of creating extra log file containing only "Bot Stop"
+ * Fix GUI milking labels
+ * Fix Clan Castle Balance not save properly
+ * Fix TH search condition always logged
+ * Fix improper local declaration on $dropKing & $dropQueen that may prevent hero power activation
+ * Fix Heroes health check for MEmu/Droid4X (screenshot caching problem fix)
+ * Fix Heroes health check for MEmu/Droid4X in new background mode (screenshot caching problem fix)
+ * Fix Village not found for MEmu/Droid4X in new background mode (screenshot not read)
+ * Fix rare issue on PC with limited memory: where BS buildings would disappear, AND log shows DLL ERROR message during resource collection; because of inconsistent deletion of graphics capture.
+ * Fix donate link at top of bot
+ * Fix GUI problem with custom troops and custom dark troops (the Dark troops GUI are not enable).
+ * Fix DebugRedArea conacatenation operator
+ * Fix Drop CC positions to deploy
+ * Fix milking error with waves x quantity of troops
+ * Improve single logoff Personal Break feature in case of maintainence or other long breaks  
+ * Improve troop deploy delay time for MEmu/Droid4X
+ * Improve Android ADB initialization when running multiple instances
+ * Improve the milking search times
+ * Add MEmu/Droid4X check & set font scale to normal to improve system message detection (manual Roboto-Regular.ttf replace still required!)
+ * Add Clan Castle locate if hide name on screen photo enabled on expert tab
+ * Updated Turkish language file for GUI
+ * Updated Portuguese language file for GUI
+ * Updated the MBRfunctions.dll with the weakbase
+
+* **V5.2.1**
+ * Add the folder Images
+
+* **V5.2** (Do not use old config files!)
  * Add Ability to train all spells
  * Add Milk Farm Attack
  * Add Collect Loot Cart
@@ -11,7 +44,7 @@
  * Add MEmu and Droid4X *** True *** Background Mode (close laptop lid, Windows Lock Session/Switch User all supported now)
  * Add new profile system. Allows profile names and the addition and deletion of profiles in the GUI.
  * Skip Donating Spells if you are not at least a TH8 or your Factory is Upgrading
- * Improve the Rearm and Reload Function
+ * Improve the ReArm and Reload Function
  * Improve Error Msg MBRFunc Close
  * Improve train troops click speed
  * Improve zoom-out stability ("zoom-out over waters" edition)
