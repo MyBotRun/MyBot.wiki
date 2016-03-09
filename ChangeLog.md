@@ -1,4 +1,4 @@
-* **V5.2.2**
+* **V5.2.2 (will be released soon)**
  * Fix "wait when other device" connects for MEmu/Droid4X and BS1/2 in non background mode
  * Fix Barracks Boost issue when not all barracks boosted with missing image
  * Fix Halt Mode stop immediately when time option used
