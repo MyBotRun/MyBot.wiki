@@ -4,6 +4,8 @@
  * Improve building upgrade GUI to show useful data on upgrade selected
  * Add upgrade time awareness to building upgrades to reduce checking of upgrades in process
  * Add upgrade time awareness to lab upgrades to reduce unnecessary checking of upgrade in process
+ 
+* **V5.2.2**
  * Fix "wait when other device" connects for MEmu/Droid4X and BS1/2 in non background mode (manual Roboto-Regular.ttf replace still required!) *1* see notes below
  * Fix Barracks Boost issue when not all barracks boosted with missing image
  * Fix Halt Mode stop immediately when time option used
@@ -48,7 +50,7 @@
  * Updated MBRfunctions.dll with new weakbase images
 
  Notes:
- *1* MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font for displaying messages. MyBot.run cannot detected these messages.
+MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font for displaying messages. MyBot.run cannot detected these messages.
      We point to forum thread how-to easily update a supported font file in release announcement.
 
 * **V5.2.1**
