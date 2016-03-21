@@ -1,3 +1,18 @@
+* **V5.3.1**
+ * Fix removal of ghost tray icons when rebooting MEmu
+ * Fix bot window double redraw using start/stop buttons
+ * Fix Request Button check (Due CoC version 8.212.3 update)
+ * Fix Open Profile page(Due CoC version 8.212.3 update)
+ * Fix The DE/Trophies OCR on search villages(Due CoC version 8.212.3 update)
+ * Fix Read Shield status when Guard shield is present (Due CoC version 8.212.3 update)
+ * Updated Wall upgrades, masking the core and center of the base is now more precise
+ * Updated Russian language file (from @rulesss)
+ * Updated German language file (from @fliegerfaust)
+ * Updated Italian language file (from @davideroma)
+ * Improve Android ADB error handling for screencap and send mouse
+ * Improve Android time lag logic rebooting earlier and during village search
+ * Improve Android detect running instance and reboot handling
+
 * **V5.3**
  * Add 2 more slots to building upgrades tab (8 total now available)
  * Add auto repeat capability to enable continuous upgrade of buildings
