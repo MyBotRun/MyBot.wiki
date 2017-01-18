@@ -15,7 +15,7 @@
 **SOFTWARE Requirements**
 
 * Must have at least Windows Vista/7/8/8.1/10 (MBR 5.X+ doesn't support Windows XP anymore. If you're using Windows XP upgrade your Operating system)
-* Android emulator: [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.0.2](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/)  OR [MEmu 2.3.1](http://www.memuplay.com/) OR [Droid4X 0.9.0.1 beta ](http://www.droid4x.com/)
+* Android emulator: [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.0.2](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/)  OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR [Droid4X 0.9.0.1 beta ](http://www.droid4x.com/)
 * [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 * [Microsoft .NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653)
 * [AutoIt](https://www.autoitscript.com/cgi-bin/getfile.pl?autoit3/autoit-v3-setup.exe)
