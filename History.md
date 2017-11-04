@@ -65,4 +65,8 @@ Old Versions : https://github.com/MyBotRun/CoCBot
 
 ![CGB V4](http://i.imgur.com/tL3oL2b.png)
 
-![MBR V7.3.1](https://i.imgur.com/BUFuLdr.png)
+![MBR V7.3.1 mini](https://i.imgur.com/BUFuLdr.png)
+
+![MBR V7.3.1](https://i.imgur.com/0oanMvm.png)
+
+![MBR V7.3.1 docked](https://i.imgur.com/6rt17X2.png)
