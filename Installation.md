@@ -15,7 +15,7 @@
 **SOFTWARE Requirements**
 
 * Must have at least Windows XP/Vista/7/8/8.1/10 or a Windows Server Edition
-* Android emulator: [Nox 5.x] (https://www.bignox.com) OR [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.0.2](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/) OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR LeapDroid, KOPLAYER, iTools, Droid4X ...
+* Android emulator: [Nox 5.x](https://www.bignox.com) OR [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.0.2](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/) OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR LeapDroid, KOPLAYER, iTools, Droid4X ...
 * [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 * [Microsoft .NET Framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17851)
 * [AutoIt](https://www.autoitscript.com/cgi-bin/getfile.pl?autoit3/autoit-v3-setup.exe)
