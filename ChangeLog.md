@@ -1,15 +1,315 @@
-* **V6.5.4**
+* **V7.3.1**
+ * Split Hero Ability Activation Methods for each Hero and add new Option
+ * Fix missing Valkyrie level 6
+ * Fix Custom Donate not working properly
+ * Fix logs not refresh after switching from Mini to Normal GUI Mode
+ * Fix Android Window hide/show and manual re-positioning
+ * Fix Builder Base having Problems zooming out sometimes
+ * Fix loading auto upgrade min resource configuration when using /mg command line options
+ * Fix enabled GUI Controls when switching from mini to normal mode in waiting run mode
+ * Improve CC Spell drop when same type exists in Army (CSV RECALC not required anymore)
+ * Improve hero upgrade detection
+ * Improve bot rebooting Android when Gfx Errors (missing objects) detected
+ * Improve window position of bot and Android window for new profile
+ * Add /console option to show console window with raw logs
+ * Update Italian Language File by @quisazadrah
+
+* **V7.3**
+ * Add Auto Update for Normal and Builder Base and Builder Base Stats (thx to DocOC team and ViperZ)
+ * Add MEmu 3.5.0.2 DirectX support
+ * Add Clash Of Magic support, https://www.clashofmagic.net/
+   Server 3: http://download825.mediafireuserdownload.com/g29mv74piaqg/jeab7w484b77n86/Magic-CoC_S3-9.105-R1.apk
+   http://www.tomzpot.com/android-games/clash-of-magic-9-105-10-private-server-september-2017/
+ * Add Mini GUI mode to run/launch more than 10 bots (can be also enabled with command line option /minigui or /mg)
+   New title bar icon to switch between normal and mini GUI mode
+ * Add automatic Android reboot after configured run-time hours (default is 24) to prevent severy Android issues like memory leak, graphics error etc.
+ * Add /? command line option to show help on additonal command line paramter and options
+ * Fix wall upgrade not saving resources for enabled non-repeated building upgrades when a builder is available
+ * Fix Wait For Clan Castle Spell not getting detected sometimes
+ * Fix Log Messages when Heroes are not enabled to auto Upgrade
+ * Fix Balloon Donation Issues
+ * Fix Wall Upgrade Ignoring Auto Warden Upgrade when checking if enough Elixir is available
+ * Fix Several Bugs and outdated values by @NguyenAnhHD
+ * Fix Clone Spell not getting brewed before going to Attack by @ViperZ
+ * Improve Weak Base Eagle Lvl 2 Detection
+ * Improve Dead Base Collector Lvl 11 Detection
+ * Improve village measuring with secondary images to fix zoom out loop when village cannot be measured
+ * Improve remaing attack time calculation
+ * Improve bot launch time when no Android Emulator command line parameter was specified
+ * Improve Android reboot on time lag after 2 detections
+ * Improve watchdog process restarting unresponsive bots after 3 Minutes (was 2 Minutes) and Bot API window communication
+ * Improve ADB Click&Drag for input drag mode (when not accurate Click&Drag script is used)
+ * Update ProfileReport Code & OCR
+ * Show bot window when Android Window activated (both ways)
+ * Bot start/stop/pause and resume added to tray menu
+ * New MyBot.run.MiniGui "reference app for modders/devs" controlling bot backend process using Window Messages
+
+* **V7.2.5**
+ * Add Inferno Lvl 5 to Weak Base Images/GUI settings, add Lvl 4 tile and lowered tolerance
+ * Lower Eagle Lvl 1 tolerance for better Weak Base detection
+ * Fix Weak Base
+ * Fix Wait for Heroes Queen and Warden
+ * Fix train Balloon
+ * Fix upgrades possible when bot is paused
+ * Fix rare redline variable not declared error
+ * Update Arabic Language By @awssaad
+
+* **V7.2.4**
+ * Add Bot / Android Option to select preferred Android Background Mode
+ * Add BlueStacks2/3 and iTools support for ADB screencap Background Mode
+ * Add KOPLAYER and Nox WinAPI/DirectX support for Background Mode
+ * Add Nox Dock Mode support
+ * Add Ability to Disable Bot Notifications suggested By HarchH
+ * Fix Bad Pixel Check in Training when Bot runs while Troops change
+ * Fix closing WerFault Message
+ * Fix Share Replay Function
+ * Fix SmartWait for Heroes
+ * Update DropTrophy Drop Location to drop Troops/Heroes further into the grass
+ * Update Azerbaijan and Turkish Language By Z E C K
+ * Update Vietnamese Language by NguyenAnhHD
+
+* **V7.2.3**
+ * Fix Main Screen Locating & Troop Training for August 4th Update
+
+ * Add activate Clock Tower Boost when available w/o condictions
+ * Add BlueStacks 3 multi-instance support (bot command line parameter is still BlueStacks2!)
+ * Add additional Android options under Bot/Android to launch a ADB shell or install apps from Play Store
+ * Add support for CoC distributor Tencent
+ * Fix Clock Tower Detection & Activation
+ * Fix Heroes not boosting
+ * Fix Builder base not collecting all resources
+ * Fix Bot Crash when Wait for CC is enabled with duplicate Spells in CC
+ * Fix switching between Builder Base and Normal Village
+ * Fix Bot crash when computer run cycle reaches 48.7 days
+ * Fix bot crash when initiate attacks using external edge in most languages except BahasaIND, French, Italian,
+   Spanish
+ * Fix CSV row number error
+ * Fix failed to find/press retry search button when every 30 minutes in cloud
+ * Fix Retry search button pushed in cloud, search not continued but waiting for CoC restart issue
+ * Fix Korean OCR for donation
+ * Fix 0 Second Random Train Delay Issue by sleepnmojo
+ * Improve MEmu 3.x screen resize
+ * Improve BlueStacks DPI setting to 160 DPI
+ * Update Azerbaijan and Turkish Language By Z E C K
+ * Update Arabic Language By awssaad
+ * Update Vietnamese Language by NguyenAnhHD
+ * Update German Language
+
+* **V7.2.2**
+ * Fix bad train troop pixel porblems
+ * Fix bot background mode when BlueStacks2 using OpenGL (GlRenderMode=4)
+ * Fix max level and cost for spells
+ * Fix Name tab for schedule notify
+ * Fix Icons not updating
+ * Fix disabled Misc Tab when Bot is running/paused
+ * Lower Clock Tower Tolerance to improve Detection
+ * Improve bot boot time by 17 Seconds for BlueStacks/BlueStacks2
+ * Update Azerbaijan and Turkish Language By Z E C K
+
+* **V7.2.1**
+ * Add Builder Base collect resources and activate Clock Tower
+ * Add Bot Android Option "Use script for accurate Click & Drag", unchecking can solve swipe issues
+ * Improve reliability of detecting if window is open to builder base and not main base
+ * Improve ADB handling when ADB process killed
+ * Fix random errors with upgrade building/hero "windows not detected as open" by moving pixel check location with new values
+ * Fix errors reading building upgrade cost when not enough resources with new XML file for pink text
+ * Fix 20 Seconds launch delay (due to Android initialization)
+ * Fix confusing error message during training referring to TrainRevamp tab
+ * Fix recursive loop error when problem occurs when finding train icons with ImgLoc
+ * Fix pixel values & locations for Shield & Guard check used for Unbreakable mode
+ * Fix undeclared variable error when using Milk Attack
+ * Fix train window hero upgrade detection not attacking when waiting for heroes
+ * Fix rage spell brewing
+ * Fix BlueStacks reboot loop
+ * Fix Warden instant activation when using CSV attack scripts, due slow render of Warden health status in attack bar
+ * Update Azerbaijan and Turkish Language By Z E C K
+ * Update Arabic Language By awssaad
+ * Update Vietnamese Language by NguyenAnhHD
+ * Remove erroneous message when heroes are upgrading, and 1 attack mode selected "wait for heroes" but is not enabled
+
+* **V7.2**
+ * Add Nox 3.8.2 and DirectX support, fix Click&Drag and automatic screen config
+ * Add new system to use translate
+ * Add Suspend Android options under Bot/Android to suspend Android (CoC process) during Search/Attack or also for every ImgLoc call
+ * Add SmartZap/NoobZap FTW Mode
+ * Add Spells Brew Custom Order
+ * Add Drop On Building CSV attack enhancement: adds MAKE for target building, MAKE near red line closest to building, and can DROP on building locations.  Allows spell drop inside base, and targeting of key buildings with special troops during attack.
+ * Improve thread utilization for multiple running bots sharing maximum number of available logical processors
+ * Improve thread utilization for running bot limiting maximum number of available logical processors
+ * Improve multiple bots limiting number of running bots at the same time (command line option /nobotslot or /nbs disables this feature: useful for development/debugging)
+ * Improve multiple bots launching at the same time to ensure only one is launching
+ * Improve Android Window resizing to abort earlier when not working
+ * Replace duplicated "getproperty" ImgLoc DLL call functions with single function
+ * Reduce duplicate image searching for defense buildings when using both WeakBase filter and CSV scripted attack method
+ * Improve handling of building data using a scripting dictionary to simplify sharing location data learned between bot features
+ * Embellish CSV attack scripts SIDEB command with additional target buildings (now includes: EAGLE, INFERNO, XBOW, WIZTOWER, MORTAR, AIRDEFENSE)
+ * Improve find TH during village search
+ * Fix Attack Schedule Random Close being an hour wrong
+ * Fix Attack Schedule Wait Time for Random Close returning negative Value
+ * Fix MEmu 2.5.0 tool bar width for Window resizing
+ * Fix Window Resize that did cause wrong height on some systems
+
+﻿***Fixes required for SC May 22 Game Update***
+ * Change pixel locations/colors & OCR for:
+ *   Main screen (location, reading resources & trophy, gem spend window open, game language)
+ *   Resource Collection (Update collect only one of each type, new collect images, treasury window)
+ *   Request CC (chat tab window open/close)
+ *   Donate CC (numerous changes to button detect, window locations, etc; due differences between emulator rendering)
+ *   Troop Training (tabs, arrows, page detection)
+ *   Attacking (attack button, page detection, wait for clouds, star bonus)
+ *   Upgrade buildings (resource type used, reading building names)
+ * Added detection of builder base window, and return to main base.
+
+ *** WARNING>> SOME BOT FEATURES ARE NOT OPERATIONAL!!!!
+ Not Working:
+ >> Building Upgrades, Lab Upgrades
+ Not Tested:
+ >> Halt modes, Attack schedule, unbreakable mode, quick train, boosting, alternate attack modes (TH side attack, DE side attack, etc), various CoC Reload error messages, and debug test buttons.
+
+
+* **V7.1.4**
+ * Add Nox 3.8.1.3 support
+ * Fix Strategies save file
+ * Fix auto-activation of heroes sometimes not working
+ * Fix Android resize bot crash when Android crashes or Android Window is unavailable at wrong time
+ * Fix auto-start delaying also 2nd or more manual starts
+ * Improve shared folder handling
+ * Improve the train time click/checks delays
+ * Update example TH9 GoWiPe Strategy file to be compatible with train revamp changes made in v7.
+ * Change "Delete Temp Files" feature to include recursive removal of DEBUG files\folders when users enable debug long term.
+ * Removed the redundancy on Train log
+ * Update Russian Language File by @Vlab97
+
+* **V7.1.3**
+ * Add Suspend Computer option to SmartWait and Attack Schedule (see https://mybot.run/forums/index.php?/topic/29562-how-to-use-new-suspendsleep-computer-support/ for more details)
+ * Add Inferno lv4 , Mortar Lv9/10 , WizardTower lv10 , Xbow lv5 and AD lv9 to weakBase Images/GUI settings
+ * Add ObjEvent Code to handle with Objects errors and Poor Connection on Notify.
+ * Fix training not completing when out of resources detected but not restored or incorrectly detected in first place
+ * Fix SmartWait initiating wait for heroes
+ * Fix detect CoC App not installed (introduced in 7.1)
+ * Fix MEmu wrong phone layout for new instances (only MEmu till 2.6.1 impacted)
+ * Fix BlueStacks set screen size crashing bot due to recursion
+ * Fix MEmu sometimes not starting
+ * Fix watchdog restarting bots after computer resuming from sleep
+ * Fix z order of detached shield (when docked in Windows 7)
+ * Fix creation on imglog debug images when not configure with /lib/imglocdebug.txt
+ * Fix eventual issue if the object 'WinHTTP' was not created on Notify
+ * Fix Telegram last cmd on Stop/Start BOT
+ * Fix Telegram LOG remote command
+ * Fix Telegram Keyboard translate commands
+ * Fix Wait for Spells
+ * Improve CoC network reconnecting state detection and restart CoC during village search and home screen checks
+ * Improve auto-start bot so auto-start can be stopped
+ * Improve bot crashed handling during waiting for clouds
+ * Arabic Language File by @awssaad
+
+* **V7.1.2**
+ * Add Persian Alphabet Recognition for Donation
+ * Fix MEmu wrong phone layout used for window resizing introduced in 7.1
+ * Fix halt mode for Dark Elixir Full
+ * Optimize Translate GUI and identify unused number of translate
+ * Add auto slide bot when docked (when using new My Bot design Title Bar is used)
+
+* **V7.1.1**
+ * Fix DPI awareness switch from scaled compensation title bar height in classic window title bar design mode (docked Android window was cut off at bottom)
+ * Fix classic window title bar design mode resizing/hiding active window during bot launch
+ * Fix some incorrect GUI translate references
+
+* **V7.1**
+ * Fix General BlackList Donations GUI setting not saved
+ * Stop troop training in Halt Mode(s) -On-line Only & -Donate Only
+ * Fix memory leak in OCR
+ * Fix attack not starting when clan castle not available (broken)
+ * Fix rare bot freeze/crash during launch and run mode
+ * Fix trophy drop not working with long cloud wait time
+ * Fix ADB send text to correctly escape symbols
+ * Fix not check the collect resources, rearm, clear tombstones with new profile
+ * Fix user mouse wheel with CTRL key for zoom-in/-out in dock mode
+ * Fix rare issue with Halt mode when user sets one of "not online" modes and low loot error occurs
+ * Fix minor Smartzap Errors @TripleM
+ * Fix tracking troop training TIME
+ * Fix random timer issue due AutoIt bug in TimerDiff() function with replacement timer functions
+ * Fix CoC double launch (e.g. in BS, but others might have been effected as well)
+ * Improve redline fall back to outer green for smaller villages
+ * Improve bot memory allocation
+ * Improve Android Window resize and docking
+ * Improve ADB session restart after 10 timeouts
+ * Improve bot window  z ordering for detached shields (using when LeapDroid docked)
+ * Add layout with custom title bar and in docked mode slide bot into Android
+ * Add forced timer activation of Grand Warden "eternal tome" ability separate from other heroes
+ * Add league image on trophy setting
+ * Add Auto collect Treasury when Treasury is full and when resources lower than the set values.
+ * Add support for hires Windows DPI > 100% (tested with Windows 10, BS1/2, iTools, MEmu, LeapDroid at 200%/192 DPI and Windows Server 2016 iTools, Droid4X, KOPLAYER at 125%/120 DPI)
+ * Add command line option /dpiaware to always set bot DPI Aware, scaled at 100% if possible
+ * Add bot command line parameter /nowatchdog for debugging or when watchdog shouldn't be launched
+ * Add max trophy search filter
+ * Add MyBot.run.Wmi.exe process used to list and query Windows Process information
+ * Add automatic random order fill of Custom Troop Order slots when user does not assign all troops
+ * Finalize global variable refactoring started in v7.0.0
+ * Change minimum .NET Framework requirement to 4.0 (adds Windows XP support)
+ * Change MEmu default/expected Android Screen layout to 860x732 without system bar (only important when phone_layout cannot be retrieved)
+ * Azerbaijan Language File by @Z E C K
+ * Update Russian Language File by @Vlab97
+
+* **V7.0.1**
+ * Fix AutoIt Errors/crashes when checking donate request due variable not defined
+ * Fix Meet One Condition For Attack GUI Setting
+ * Fix Wrong Bowler Troop Space and Archer Train Time
+ * Fix Delete Queued Spells on Quick Train
+ * Fix Custom Train Order not working
+ * Fix Wall upgrade issues where wall is upgraded, but reports no upgrade possible
+ * Fix GUI issues with Quick Train, CSV Script red line method, and training time
+ * Fix bot crash when debug log was enabled manually in script
+ * Fix unnecessary repeated hero activation when certain end battle options used
+ * Improve console log messaging
+ * Update Vietnamese Language File (by @NguyenAnhHD)
+
+* **V7.0**
  * Major Code Cleaning and formatting
- * Add Auto Resume after x Minutes. Suggested by @takamper
+ * Add Korean Alphabet Recognition for Donation - 108 chars
+ * Add Auto Resume after x Minutes. (Suggested by @takamper)
+ * Add 2 More End Battle Options related to Overall Battle Damage. (Suggested by @rahulblaze)
  * Add 2 More Auto Upgrade Slots
- * Add Vietnamese Language File by @NguyenAnhHD
- * Add Spanish Language File by @dcm4682
- * Updated Russian Language File by @Vlab97
- * Fix About Us tab display incorrectly on system local as Chinese and some others
+ * Add Auto Activate Hero Ability when Battle Damage is above 92%
+ * Add CheckBox to disable Donate
+ * Reduce open Army to only open when it's needed (Estimate training time)
+ * Show Shield and PBT time remaining in BOT LOG if checked
+ * Fix redline detection choosing best out of 4 images for best attack
+ * Fix redline falling back to outer green when line too short
+ * Fix About Us tab display incorrectly on system locales as Chinese and some others
+ * Fix Stats tab title rows Korean display problems
+ * Fix Run Time occasionally displays garbage time at bot first start without target emulator running
+ * Fix Random Delay not working when Max # input first
+ * Fix Wait For CC Spell
  * Fix small Bug in DonateCC Debug Testing
  * Fix test village size debug button
- * Fix redline falling back to outer green when line too short
  * Fix transparent bot when "Hide when minimized" is used
+ * Fix Bot looping through Obstacles with no Elixir available
+ * Fix Balloon and Wizard getting not detected sometimes while Donating
+ * Fix GUI redraw in Donate Tab
+ * Fix drawing yellow circles when selecting upgrades and smartwait is active
+ * Fix bot crashes due to bot window refresh initiated from dll
+ * Fix GUI in attacks tabs that got enabled during bot start/stop when it should stay hidden
+ * Fix GDI memory leak
+ * Fix custom train order
+ * Fix wrong Android Emulator being using in rare cases of bot crash
+ * Fix smartwait errors with minimum wait time settings & short shield times
+ * Fix file handle leak on \Device\NamedPipe
+ * Improve skip wall upgrade logic to allow wall upgrades when adequate resources exist for buildings+walls
+ * Improve bot memory allocation
+ * Improve speed disabling and enabling all GUI controls during bot start/stop
+ * Improve Android launch when VirtualBox VM parameter dynamically change
+ * Improve Upgrades when Android docked to draw yellow circles on existing upgrades
+ * Improve manually locate townhall automatically rebooting bot
+ * Improve switch language automatically rebooting bot
+ * Improve run time with days format in stats tab
+ * Improve the Lighting Spell detection and Freeze on Train
+ * Enable Au3Stripper to reduce compiled script size
+ * Vietnamese Language File (by @NguyenAnhHD)
+ * Spanish Language File (by @dcm4682)
+ * Korean Language File (by @sadam129 @school4i)
+ * Update Russian Language File (by @Vlab97)
+ * Update Portuguese Language File (by @RoPa)
 
 * **V6.5.3**
  * Add Donation of 2 Space Spells
@@ -18,13 +318,13 @@
  * Fix error deploying all available heros during trophy drop
  * Fix SmartZap And N00bZap Mode
  * Fix Full Drop line first Redline point not starting/ending at axis position
- * Fix using selected redline strategy in CSV Attack on live base when standard attack (not used!) had DES or TH attack selected
+ * Fix using selected redline stratey in CSV Attack on live base when standard attack (not used!) had DES or TH attack selected
  * Fix weak base detection mixing live and dead base settings
  * Fix Donation Clan Mates Filter setting not saved when Cyrillic/Chinese Alphabet Recoginition checked
  * Fix "cannot use ADB on shared folder" error for BlueStacks (and probably other Androids) related to a timing issue
  * Fix Training Minions instead of Bowlers issue
  * Fix Incorrect statistics of Donate Wizz, Ball, Golem and Witch
- * Fix Check Dark Elixir Full does not work on Attack Screen
+ * Fix Check Dark Elixier Full does not work on Attack Screen
  * Fix Language not shown correct on fresh Profiles
  * Fix to use SearchCamps before not use when bot is in idle mode only wait full camps
  * Fix Bully Mode errors on search Village
@@ -89,7 +389,7 @@
 * **V6.5**
  * Fix the Spells Factory and Brew Capacity issues
  * Fix possible error or variables in IsGUICheckedForSpell
- * Fix Clean Yard log when not enabled
+ * Fix CleanYard log when not enabled
  * Fix Button Search Mode
  * Fix the Remain Time to request CC Troops|OCR
  * Fix the Request CC troops (DEC Update)
@@ -102,7 +402,7 @@
  * Fix the train custom troops (DEC Update)
  * Fix the OCR Language detection (DEC Update)
  * Fix the Hero auto activation on low health (DEC Update)
- * Fix the Collect Obstacles with snow (DEC Update)
+ * Fix the Colect Obstacles with snow (DEC Update)
  * Fix the Notify Restart Loop
  * Fix the Snow theme detection
  * Improve the MyBotRunImgloc.dll
@@ -137,7 +437,7 @@
  * Fix Close While Train issues
  * Fix Wait for Heroes & Spells for SC Oct Update
  * Fix some setlog issues
- * Fix rare bot freeze during Android initialize phase (related to a mutex bug)
+ * Fix rare bot freeze during Android inizialize phase (related to a mutex bug)
  * Fix Donate GUI overlap bug
  * Fix iTools docking refreshing Android screen
  * Full revamp of Notify v1.5.1
@@ -182,7 +482,7 @@
  * Fix ADB problems when connection is not returning anything
  * Fix LeapDroid GUI error/crashing when starting Android System Bar
  * Improve village search not centering enemy village anymore
- * Improve tree obstacles removal with additional tile for large trees
+ * Improve tree obstacles removal with additonal tile for large trees
  * Improve obstacles removal to get executed also during bot idle
  * Improve deadbase collector lvl 7 50% detection
  * Improve LeapDroid Android reboot behavior and it works now well with all other Android's
@@ -260,7 +560,7 @@
  * Fix detection of "Please Rate CoC" message due change in window position with recent game update
  * Fix GDI memory leak when using weak base filter with save debug images enabled
  * Fix village attack delay settings reset to same min/max value when using more than 9 seconds of delay.
- * Add additional log messages to help track error with DLL calls for weak base filter
+ * Add additional log messages to help tracl error with DLL calls for weak base filter
  * Add advise if loot cart found but no collectable because near clan chat tab @sardo
  * Add option to disable collector filters in Dead Bases (transform DB search in LB search) @sardo
  * Add White List Donations: Donate Only to specific clan mates @sardo
@@ -276,7 +576,7 @@
  * Fix Rearm "only when needed" feature to check rearm after all major reload errors (Personal Break, Maintenance, Another device)
  * Fix random errors with some buttons when random click feature enabled
  * Fix Warden locate and upgrade issues in building upgrade feature
- * Fix selecting upgrades during smart wait
+ * Fix selecting upgrades during smartwait
  * Fix clicking upgrade type icon to select building
  * Fix Android by automatically reboot when clicks fail on train or donate page 5 times
  * Fix double Android restart on error when docked
@@ -325,7 +625,7 @@
  * Improve Android Shield support in Window 7
  * Improve non background mode not stealing focus to bring android to front
  * Improve train order log message
- * Increase maximum cloud time while searching to ~4 hours for Titan/Legend league attacks
+ * Increase maximim cloud time while searching to ~4 hours for Titan/Legend league attacks
  * Add warning message when heroes are found being upgraded and wait for hero is enabled in GUI
  * Add check of reload CoC messages for banned accounts and stop bot
  * Remove forced bot repositioning on low screen resolution
@@ -351,7 +651,7 @@
    Upgrades during locate are marked with yellow circle
  * Add smart "idle" training time time management to reduce online time.
    Can close CoC and/or emulator while training based on shield status, troops train time remaining, spells wait time, and/or hero wait time.  Bot checks Clan Castle remaining time till next donation and will reduce "close CoC" time to help keep CC full.  Bot GUI controls are enabled when app or emulator are closed.
- * New and improved weak base search capabilities.
+ * New and improved weak base search capabilties.
    Uses new ImgLoc image detection DLL and image library. Adds X-Bow, Inferno, and Eagle defense options.
  * Add new feature to allow users to create custom elixir and dark troop training order in GUI
  * Add upgrade, train, donate, and deploy support for all new troops/spells: Bowler[bowl], Baby Dragon[babyd], Miner[mine], Clone Spell[cspell], & Skeleton Spell[skspell].
@@ -383,7 +683,7 @@
 
 * **V6.1.4**
  * Improve Freeze, Poison, and Haste spell training detection
- * Improved donation detection images for Healer, Barbarian, Lava Hound, Wizard, Poison, Earthquake, Haste.
+ * Improved donaton detection images for Healer, Barbarian, Lava Hound, Wizard, Poison, Earthquake, Haste.
  * Fix manual TH locate warning error creating confusion on proper button to choose
  * Fix variable not declared error in attack planner
  * Reduce (hopefully fixed) resource collection errors with new match images
@@ -417,8 +717,8 @@
  * Adjust some default bot values. Some to help behave less like a bot: added 20ms to training click delay, others added random village search delay 1-4 seconds.
 
 * **V6.1.2**
- * Add Taiwan language translation by @flowclouds
- * Add Turkish language translation by @LadyBluee
+ * Add taiwan language translation by @flowclouds
+ * Add turkish language translation by @LadyBluee
  * Improved donate castle clan dark spell
  * Fixed open donate chat
  * Improved recognitions troops & spells train & donate window
@@ -427,13 +727,13 @@
  * Add French language translation by @Boju (Missing some translate, to be added later)
  * Fix Wrong donation first troop when troop to donate do not fit in castle
  * Add button open strategy folder
- * Add Persian language translation by Raad and Ali Faraji
+ * Add persian language translation by Raad and Ali Faraji
 
 * **V6.1.1**
  * Improve BlueStacks2 zoom-out over waters, replaced ADB script with AutoIt click&drag and ctrl mouse-click (same as BlueStacks now)
  * Fix donated troops not re-trained right before attack
  * Fix bot language setting when running with command line parameters
- * Add Italian language translation by @davideroma94 and @terzo33
+ * Add italian language translation by @davideroma94 and @terzo33
  * Fix attack bar troops detection
  * Fix donate castle clan troops
 
@@ -441,24 +741,24 @@
  * Fix deadbase collectors default value first start
  * Improved rage spell train window
  * Fix queen detection train window
- * Fix language translation available (at this moment only German translate it is available)
+ * Fix language translation available (at this moment only german translate it is avaiable)
 
 * **V6.0**
  * New GUI interface, more user friendly
  * Updated elixir troop training barracks positions for May 2016 update
  * Updated donation for May 2016 update
  * Improve donation when no spells are available to skip spell donation
- * Improve multiple bot instances grouped in task-bar
+ * Improve multiple bot instances grouped in taskbar
  * Improve bot launch time
  * Strategies, load and save your train/search/attack settings
  * Add search options: numbers of searches, cup ranges, army camps %
  * End battle options split for dead bases, active bases, th snipes
  * Add Number of Walls in statistics (needs to be manually entered and updated)
  * Milking Attack improved, now also usable by LOW performance computers
- * Fix profile report read attacks and defenses
+ * Fix profilereport read attacks and defenses
  * Fix bot window double redraw using start/stop buttons
  * Fix random Wizard training issue due training window icon change in recent update
- * Improve maintenance break detection with OCR remaining time and adjust reload click frequency
+ * Improve maintainence break detection with OCR remaining time and adjust reload click frequency
  * Improve Spell training to ensure training of spells for next attack when camp is full
  * Improve Hero activation reliability when CSV scripts use long SLEEPAFTER values
  * Add detection for Rate CoC message and click never to close window
@@ -479,7 +779,7 @@
  * Fix earthquake detection issues
  * Update barrack mode training for new barrack levels with more troops
  * Add attack scheduler (hours of day AND days of week)
- * Add separate option to remove gem box
+ * Add seperate option to remove gem box
  * Updated OCR spell detection in train window
  * Fix Queen hero recognition
  * Improved rage spell detection train window
@@ -528,7 +828,7 @@
  * Improve building upgrade GUI to show useful data on upgrade selected
  * Add upgrade time awareness to building upgrades to reduce checking of upgrades in process
  * Add upgrade time awareness to lab upgrades to reduce unnecessary checking of upgrade in process
- 
+
 * **V5.2.2**
  * Fix "wait when other device" connects for MEmu/Droid4X and BS1/2 in non background mode (manual Roboto-Regular.ttf replace still required!) *1* see notes below
  * Fix Barracks Boost issue when not all barracks boosted with missing image
@@ -539,6 +839,7 @@
  * Fix problem of creating extra log file containing only "Bot Stop"
  * Fix GUI milking labels
  * Fix Clan Castle Balance not save properly
+ * Fix improper local declaration on $dropKing & $dropQueen that may prevent hero power activation
  * Fix TH search condition always logged
  * Fix improper local declaration on $dropKing & $dropQueen that may prevent hero power activation
  * Fix Heroes health check for MEmu/Droid4X (screenshot caching problem fix)
@@ -570,11 +871,12 @@
  * Add location selection check for "Clan Castle (Broken)", for villages without a Clan Castle (not rebuild yet)
  * Updated Turkish language file for GUI
  * Updated Portuguese language file for GUI
+ * Updated the AttackCSV with Gold & Elixir Storages sides
  * Updated Chinese language file (from @mitoomi)
  * Updated MBRfunctions.dll with new weakbase images
 
  Notes:
-MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font for displaying messages. MyBot.run cannot detected these messages.
+ *1* MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font for displaying messages. MyBot.run cannot detected these messages.
      We point to forum thread how-to easily update a supported font file in release announcement.
 
 * **V5.2.1**
@@ -588,6 +890,7 @@ MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font fo
  * Add wait for hero before attack capabilities
  * Add expert option to allow Personal Break log off for single time (avoid 3 separate breaks)
  * Add Halt - When Shielded modes
+ * Add new BOT stop and Bot Close "Halt" options
  * Add Halt - When Dark Elixir full and All Storage full modes
  * Add Remove all Obstacles from your village
  * Add MEmu and Droid4X *** True *** Background Mode (close laptop lid, Windows Lock Session/Switch User all supported now)
@@ -635,7 +938,7 @@ MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font fo
  * Fix the Shield color check in Attack page for the last SC update
  * Fix the BlueStacks resolution for the last SC update on BS versions v0.9.x and v0.10.x. (Bluestacks v2 is not affected)
 
-﻿* **V5.1.2**
+* **V5.1.2**
  * Fix pushbullet bot restart
  * Fix Droid4X launching CoC too early
  * Improve TH Detection
@@ -738,38 +1041,39 @@ MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font fo
  * Fix Searching for TH when TH Snipe is enabled
  * Fix Detection of League level after Attack
 
-* **V5** 
+* **V5.0**
  * GUI Multi Language
  * Bluestacks v2 and Droid4x supported
  * TH / DE Side Attack for Live Bases
  * TH Snipes While Train (But maybe this wont be useful to you anymore..)
  * Can make troops only to Donate , the bot will maintain that quantity select on GUI in army composition.
- * Heroes Upgrade continuously 
+ * Heroes Upgrade continuously
  * New System to personalize your TH Snipes attack : \THsnipe\ csv files
  * New Walls Detection code - just need the new images
- * New TH detection - just need the new images with snow - new system to add more images - user friendly 
- * New Inactive Base detection - new system to add more images - user friendly 
+ * New TH detection - just need the new images with snow - new system to add more images - user friendly
+ * New Inactive Base detection - new system to add more images - user friendly
  * Train system with scroll left for queued troops
  * A Lot of fixes to SC December Update and the Winter Theme!!
 
-* **V4.2.3** 
+* **V4.2.3**
  * Improve Smart Attack 4 sides, some times was reported 3 sides deploy instead of 4, prevent some troops to drop on red line
  * Prevent some error on Smart Attack
- * Fix Double counting of Out of Sync (OoS) errors on GUI stats
  * GUI stats alignment for negative Trophy count
+ * Fix Double counting of Out of Sync (OoS) errors on GUI stats
 
-* **V4.2.2** 
+* **V4.2.2**
  * Fix the Color and position for Train Button
 
-* **V4.2.1** 
+* **V4.2.1**
  * Fix the Donate All function
  * Fix the Locate Barracks when one barrack is Upgrading
  * Fix the Spells creation , reset the variables and Stop/Start Bot
  * Minor GUI glitch, redline near Mine checkbox contained a text, now it is blank
  * Fix some spelling setlogs
- * Force random to put integer values in Attack algorithm 
- * Fix the Armycamp size error because the Chat is Open
+ * Force random to put integer values in Attack algorithm
+ * Fix the Armycamp size error because the Clan Chat is Open
  * Improve the Train System , now goes from Left to Right ArmyOverView window to Dark Spell Factory.
+ * Locate manually now with all available barracks
 
 * **V4.2**
  * New Icon and Banner - MyBot
@@ -812,7 +1116,7 @@ MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font fo
  * Collecting Mines/pumps with Collect resources disabled
  * Bot not clearing shield after Take-A-Break, and not attacking loop
  * Barracks mode with an additional dark troops training issues
- * Slow close of Profile Report window creating errors and not attacking loops 
+ * Slow close of Profile Report window creating errors and not attacking loops
  * Bot doesn't pre-cook dark troops
  * Training troops capacity problem, trouble reading number "2"
  * Balloons in First slot position during attack returning the incorrect number
@@ -931,7 +1235,7 @@ MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font fo
  * Add option exit if one or two stars earned
  * Enable sharing replay
  * Donate custom troops
- * Latin Alphabetic + Numbers + special characters ( like ñ , ç and ã ) , special Turkish and Russian characters. 
+ * Latin Alphabetic + Numbers + special characters ( like ñ , ç and ã ) , special Turkish and Russian characters.
  * Moved here halt attack options from log tab
  * Multiple profiles
  * Added option auto clear Tombstones
@@ -957,7 +1261,7 @@ MEmu and Droid4X come with a different Roboto-Regular.ttf Android System Font fo
  * Minor bug fix
  * Anti-gem spend fix : rearm, walls, build, spells, search,requestCC, ugrade heroes, train
  * New OCR recognition improved - Latin Alphabetic + special letters + numbers / Russian / Turkish
- * Debug code add 
+ * Debug code add
 
 * **V3.1.8**
  * Fix - Hide BlueStacks screen not working for some
@@ -1126,7 +1430,7 @@ It mean, when see camp nearly full: ex: 210/200 , it will not do other process(d
 
 *  **V1.1**
  * Hog Riders added
- * Raid when camp > 90% 
+ * Raid when camp > 90%
  * Upgrade wall function fixed and optimized
  * Implemented a pause/un-pause function (activate using keyboard key "pause")
  * Adjustable slider to change the time between clicking "Next" when searching to eliminate out of sync issues
