@@ -1,11 +1,11 @@
 **HARDWARE Requirements**
 
 * x86-64 processor with Virtualization AMD-v/AMD-Vi or Intel VT-x/Intel VT-d
-* 4GB of RAM/main memory
-* 12GB of disk space available
+* 2GB of RAM/main memory
+* 6GB of disk space available
 * The drivers for your PC's graphics drivers should be updated for compatibility with OpenGL ES 2.0
 [http://support.bluestacks.com/hc/en-us/articles/201502356](http://support.bluestacks.com/hc/en-us/articles/201502356)
-* 1366x768 is minimum screen size to run this bot, and you will need to auto-hide the windows task bar to allow the BOT to work correctly.
+* 1024x768 is minimum screen size to run this bot, and you will need to auto-hide the windows task bar to allow the BOT to work correctly.
 
 > The BOT requires the entire BlueStacks window to be visible during start up and learning building locations.  You also can not have any windows overlapping the BS window during operation.  Failure to follow this rule will create errors while locating buildings.
 
@@ -14,12 +14,12 @@
 
 **SOFTWARE Requirements**
 
-* Must have at least Windows Vista/7/8/8.1/10 (MBR 5.X+ doesn't support Windows XP anymore. If you're using Windows XP upgrade your Operating system)
-* Android emulator: [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.0.2](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/)  OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR [Droid4X 0.9.0.1 beta ](http://www.droid4x.com/)
+* Must have at least Windows XP/Vista/7/8/8.1/10 or a Windows Server Edition
+* Android emulator: [Nox 5.x] (https://www.bignox.com) OR [BlueStacks App Player 0.9.XX](https://mybot.run/forums/index.php?/topic/2542-guide-install-rooted-bluestacks-09245311-w-reg-changes-hidden-traps-teslas/) OR [BlueStacks App Player 0.10.XX](https://mybot.run/forums/index.php?/topic/9051-rooted-bluestacks-01075601/) (Recommended) OR [ BlueStacks 2.0.2](https://mybot.run/forums/index.php?/topic/11452-bluestacks-app-player-pro-2025623-rootedoffline-v2025627-offline-mod-root-guide-all-versions/) OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR LeapDroid, KOPLAYER, iTools, Droid4X ...
 * [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 * [Microsoft .NET Framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17851)
 * [AutoIt](https://www.autoitscript.com/cgi-bin/getfile.pl?autoit3/autoit-v3-setup.exe)
-* Dirext X 9.0 or higher installed on your system
+* Direct X 9.0 or higher installed on your system
 
 > BlueStacks warns about installation on VM or VPS:
 > Do not recommend installing the BlueStacks App Player if you have a virtual machine, e.g., Microsoft Virtual PC, VMWare Workstation, or Oracle Virtualbox, installed on the same PC
@@ -62,9 +62,9 @@
 
 * Run Visual C++ 2010 and the .NET Framework 4.0 installers, simple install, reboot the PC.
 
-* Install BlueStacks (find in software requirements section of this page)
+* Install Nox, MEmu, BlueStacks or one of the other support Android Emulator (find in software requirements section of this page)
 
-* Start BlueStacks and add your Google account that is associated with your Clash of Clans account
+* Start Android and add your Google account that is associated with your Clash of Clans account
 
 * Verify yours DPI Through Display Settings
 ![](https://i.imgur.com/E23U2bT.jpg)
