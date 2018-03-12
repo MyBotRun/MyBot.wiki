@@ -15,8 +15,7 @@
 **SOFTWARE Requirements**
 
 * Must have at least Windows XP/Vista/7/8/8.1/10 or a Windows Server Edition
-* Android emulator: [Nox 5.x](https://www.bignox.com) OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR LeapDroid, KOPLAYER, iTools, Droid4X ...
-** Inside the Bot ..\COCBot\functions\Android\Android Status & Information.txt for more Information.
+* Android emulator: [Nox 5.x](https://www.bignox.com) OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR LeapDroid, KOPLAYER, iTools, Droid4X. Inside the Bot ..\COCBot\functions\Android\Android Status & Information.txt for more Information.
 * [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 * [Microsoft .NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=40773)
 * [AutoIt](https://www.autoitscript.com/autoit3/files/archive/autoit/autoit-v3.3.14.2.zip) v3.3.14.2
