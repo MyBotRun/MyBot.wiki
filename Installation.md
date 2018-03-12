@@ -70,13 +70,12 @@
 ![](https://i.imgur.com/E23U2bT.jpg)
 
 * The game Clash of clans must be set in English
-![](https://i.imgur.com/gpD0hAG.jpg)
 
 * Modify your power options, the monitor can not be turned off or in hibernation mode.
 
 * After downloading the BOT in a .zip file, extract it. Verify that your Antivirus hasn't deleted any files. Inside the folder you will have a file named MyBot.run.exe. Double click it.
 
-* How to set up the BOT : https://youtu.be/j1Uyex9lzCU
+* How to set up the BOT : https://www.youtube.com/results?search_query=mybotrun&sp=CAI%253D
 
 
 ***
