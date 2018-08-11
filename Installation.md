@@ -15,15 +15,11 @@
 **SOFTWARE Requirements**
 
 * Must have at least Windows XP/Vista/7/8/8.1/10 or a Windows Server Edition
-* Android emulator: [Nox 5.x](https://www.bignox.com) OR [MEmu 2.5.0](http://www.memuplay.com/blog/index.php/2016/05/20/release-archive/) OR LeapDroid, KOPLAYER, iTools, Droid4X. Inside the Bot ..\COCBot\functions\Android\Android Status & Information.txt for more Information.
+* Android emulator: Inside the Bot ..\COCBot\functions\Android\Android Status & Information.txt for more Information.
 * [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555)
 * [Microsoft .NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=40773)
 * [AutoIt](https://www.autoitscript.com/autoit3/files/archive/autoit/autoit-v3.3.14.2.zip) v3.3.14.2
 * Direct X 9.0 or higher installed on your system
-
-> BlueStacks warns about installation on VM or VPS:
-> Do not recommend installing the BlueStacks App Player if you have a virtual machine, e.g., Microsoft Virtual PC, VMWare Workstation, or Oracle Virtualbox, installed on the same PC
-
 
 ***
 
@@ -34,8 +30,6 @@
 * Some important notes for all Users below Town Hall 7:
 > **This farming bot is designed for use on bases that are Town Hall level 6 and above.**
 > **Bot has been shown (and tested) to work with minor annoying bad habits on Town Hall level 4 and up.  Use on TH below between 4-6 will have image detection issues (among other problems), especially when upgrading barracks or camps.  These can not be fixed.**
-> **The bot requires at least 2 barracks to be operational and not being upgraded for the troop training code to work.**
-> **Only "barracks mode" troop training is recommended for all users below TH5 to avoid known issues.**
 > **The developers have taken great care to make sure the bot does not use gems during operation, but due to the small size of the storage's and relatively high costs of troops and upgrades below TH4, the bot may try use gems,or buy gems from the Play Store, or refuse to run due low resource levels.  This can not be fixed.**
 > **Use on TH below level 6 is not recommended or supported. We apologize for any inconvenience this creates.**
 
