@@ -70,3 +70,5 @@ Old Versions : https://github.com/MyBotRun/CoCBot
 ![MBR V7.3.1](https://i.imgur.com/0oanMvm.png)
 
 ![MBR V7.3.1 docked](https://i.imgur.com/6rt17X2.png)
+
+![MBR V7.6 Siege Machines](https://i.imgur.com/rRQsseb.png)
